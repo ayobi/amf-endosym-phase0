@@ -9,7 +9,8 @@ each 31-mer is in one piece, and the last piece ends where the unitig ends. Each
 unitig's average 31-mer count (ka:f:) x the 31-mers it adds / the 31-mers in a read (r - 30). The pieces then
 go through T1 and T2 as reads do, with these weights added up where reads are counted (assign_reads.py v0.4,
 --weights): the same t, m and rules. The spread check counts piece starts as it counts read starts. sylph,
-which only reports, is not run.
+which only reports, is not run. A unitig whose count is 0 (ka:f:0.0, a rare glitch in Logan's files) is left out
+and counted in logan.tsv (entry 17); a header with no count, or one that is not a number, stops the run.
 
   T1  every T1 run Logan holds, full index; K1 as it would read on Logan (reported)
   T2  every T2 run Logan holds, in both arms: kept in (full index, all of SILVA) and held out (T2 index,
@@ -61,7 +62,7 @@ import run_stage0a_m as M2  # noqa: E402
 import run_t1 as T  # noqa: E402
 import run_t2 as RT  # noqa: E402
 
-__version__ = "0.1"
+__version__ = "0.2"
 
 LOGAN_URL = "https://s3.amazonaws.com/logan-pub/u"          # Logan v1.2 (entry 14)
 K = 31                                                        # Logan's k
@@ -77,7 +78,7 @@ ARMS = [("T1", "full"), ("T2", "kept_in"), ("T2", "held_out")]
 INDEX_OF = {"full": "full", "kept_in": "full", "held_out": "t2"}
 ARM_NAME = {"full": "full references", "kept_in": "kept in", "held_out": "held out"}
 LOGAN_COLS = ["run", "test", "unit", "in_logan", "note", "bytes", "last_modified", "unitigs_md5", "read_length",
-              "unitigs", "unitig_bp", "pieces", "piece_bp", "weight"]
+              "unitigs", "unitig_bp", "pieces", "piece_bp", "weight", "unitigs_count_0"]
 COMPARE_COLS = ["what", "test", "arm", "run_or_unit", "lineage", "raw", "logan", "raw_n", "logan_n", "same", "note"]
 
 
@@ -200,11 +201,14 @@ def make_pieces(run, zst, pdir, r, args):
                 for h, s in unitigs(proc.stdout):
                     hit = KA.search(h)
                     ka = float(hit.group(1)) if hit else -1.0
-                    if not ka > 0:
-                        raise RuntimeError(f"{run}: a unitig header has no ka:f: count above 0: {h[:80]!r}")
-                    uid = h[1:].split(None, 1)[0]
                     st["unitigs"] += 1
                     st["unitig_bp"] += len(s)
+                    if ka == 0:                 # entry 17: left out, and counted
+                        st["unitigs_count_0"] += 1
+                        continue
+                    if not ka > 0:
+                        raise RuntimeError(f"{run}: a unitig header has no ka:f: count of 0 or more: {h[:80]!r}")
+                    uid = h[1:].split(None, 1)[0]
                     ps = unitig_pieces(s, ka, r)
                     st["unitigs_under_31_bp"] += not ps
                     for i, (p, w) in enumerate(ps):
@@ -429,7 +433,11 @@ def write_outputs(t4_dir, logan_rows, built, cmp_rows, sw, k1_reasons, k2, meta)
     if left:
         md += ["", "Positive runs left out: " + ", ".join(f"{r} ({why}; {raw} in raw reads)" for r, why, raw in left)
                + "."]
-    md += ["", "## Runs", "", f"Logan holds {n_in} of the {len(logan_rows)} runs (`logan.tsv`).", ""]
+    zero = [(x["run"], int(x["unitigs_count_0"])) for x in logan_rows if str(x["unitigs_count_0"]).isdigit()
+            and int(x["unitigs_count_0"]) > 0]
+    md += ["", "## Runs", "", f"Logan holds {n_in} of the {len(logan_rows)} runs (`logan.tsv`). Unitigs left out "
+           "for a k-mer count of 0 (entry 17): " + (f"{sum(n for _, n in zero):,}, in " + ", ".join(
+               f"{r} ({n:,})" for r, n in zero) if zero else "none") + ".", ""]
     out_rows = [x for x in logan_rows if x["in_logan"] != "yes" or x["note"]]
     if out_rows:
         md += ["| Run | Test | Line or isolate | Left out because |", "|---|---|---|---|"]
@@ -723,7 +731,8 @@ def main(argv=None):
                            "in_logan": {True: "yes", False: "no"}.get(info.get("in_logan"), ""), "note": note,
                            "bytes": info.get("bytes", ""), "last_modified": info.get("last_modified", ""),
                            **{k: pm.get(k, "") for k in ("unitigs_md5", "read_length", "unitigs", "unitig_bp",
-                                                         "pieces", "piece_bp", "weight")}})
+                                                         "pieces", "piece_bp", "weight")},
+                           "unitigs_count_0": pm.get("unitigs_count_0", 0) if pm else ""})  # v0.1 stopped at any
     a1 = json.loads((next(iter(adirs.values())) / "assign.json").read_text()) if adirs else {"made_by": ""}
     meta = {"made": now(), "assign": a1["made_by"], "minimap2": mm2, "vsearch": vsearch, "zstd": zstd_v,
             "tools": ", ".join(f"{k} {v}" for k, v in sorted(db["versions"].items())), "t": t, "m": m,

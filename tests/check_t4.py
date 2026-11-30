@@ -17,11 +17,16 @@ fraction, level) and calls in T1 and in both arms of T2, K2 failing for the same
   SRRA2         its unitigs lack the MRE's reads, so CaMg/MRE is not present there: a miss. With SRRP2 left
                 out, 1 of 5 counted positives is missed (20%), so the survey runs on raw reads
   SRRP1, SRRA1  unitigs at ka:f:3 and 2: those weights, in mapped and route counts, and the same levels
-  SRRN1         a long host unitig is added: pieces and weights as cut
+  SRRN1         a long host unitig is added: pieces and weights as cut; and a unitig with a count of 0
+                (ka:f:0), which is left out and counted in logan.tsv and T4.md (entry 17)
   SRRH1         a HiFi run added to T1's list: left out
 Checked as well: a rerun downloads, unpacks, aligns and places nothing; a cut-off download is tried three
 times, reported, and fetched on the next run; refusals (no zstd, T2 not done, a positive not in the run lists).
+Before part 2, make_pieces on small downloads (entry 17): unitigs with a count of 0 (ka:f:0.0 or ka:f:0) are
+left out and counted, the rest cut as usual; a header with no count, a negative one or one that is not a
+number stops it.
 """
+import argparse
 import contextlib
 import csv
 import functools
@@ -90,6 +95,38 @@ if not (MM2 and VS and ZSTD):
     print(("FAIL\n" + "\n".join(fails)) if fails else
           f"PASS (part 1, {n_cases} unitigs); SKIP part 2: minimap2, VSEARCH or zstd not found")
     sys.exit(1 if fails else 0)
+
+
+# ------------------------------------------------- part 1b: counts of 0 (entry 17) ---
+
+def pieces_of(name, records, r=100):
+    """make_pieces on a download of these (header, sequence) records: (meta, None) or (None, the error)."""
+    d = Path(tempfile.mkdtemp(prefix="check_t4_ka_"))
+    try:
+        fa = d / f"{name}.unitigs.fa"
+        fa.write_text("".join(f"{h}\n{q}\n" for h, q in records))
+        zst = d / f"{name}.unitigs.fa.zst"
+        subprocess.run([ZSTD, "-q", "-f", str(fa), "-o", str(zst)], check=True)
+        return T4.make_pieces(name, zst, d / "pieces", r, argparse.Namespace(zstd=ZSTD)), None
+    except RuntimeError as e:
+        return None, str(e)
+    finally:
+        shutil.rmtree(d)
+
+
+u = [bytes(prng.choice(b"ACGT") for _ in range(300)).decode() for _ in range(5)]
+meta, err = pieces_of("SRRZ1", [(">SRRZ1_0 ka:f:2.0   L:+:1:-", u[0]), (">SRRZ1_1 ka:f:0.0   L:-:2:+  ", u[1]),
+                                ("\t".join([">SRRZ1_2", "ka:f:0", "L:+:3:+"]), u[2]), (">SRRZ1_3 ka:f:3.5", u[3])])
+kept = [(u[0], 2.0), (u[3], 3.5)]
+want_pieces = sum(len(T4.unitig_pieces(q.encode(), ka, 100)) for q, ka in kept)
+want_weight = round(sum(float(b"%.6g" % w) for q, ka in kept for _, w in T4.unitig_pieces(q.encode(), ka, 100)), 4)
+check(err is None and meta.get("unitigs") == 4 and meta.get("unitigs_count_0") == 2 and meta.get("unitig_bp") == 1200
+      and meta.get("pieces") == want_pieces and meta.get("weight") == want_weight,
+      f"counts of 0 left out and counted: {meta or err}")
+for why, rec in (("no count", ">SRRZ2_1 L:+:2:-"), ("a negative count", ">SRRZ2_1 ka:f:-1.0"),
+                 ("a count that is not a number", ">SRRZ2_1 ka:f:nan")):
+    meta, err = pieces_of("SRRZ2", [(">SRRZ2_0 ka:f:2.0", u[0]), (rec, u[4])])
+    check(meta is None and err and "no ka:f: count of 0 or more" in err, f"{why} stops make_pieces: {meta or err}")
 
 # --------------------------------------------------------------- part 2: world ---
 
@@ -571,6 +608,8 @@ with tempfile.TemporaryDirectory() as td:
         check(cmp_ and all(x["same"] == "yes" for x in cmp_),
               f"compare.tsv: {[x for x in cmp_ if x['same'] != 'yes']}")
         md = (out / "T4.md").read_text()
+        check(all(lg[r]["unitigs_count_0"] == "0" for r in short) and
+              "Unitigs left out for a k-mer count of 0 (entry 17): none." in md, "no unitigs with a count of 0")
         check("Logan misses 0 of the 6 positive runs that are present in raw reads and that Logan holds (0%): 10% or "
               "less, so **the survey can run on Logan unitigs**." in md, "T4.md: the switch at 0%")
         check("K1: would pass." in md and "K2: would fail: Iso C: novel (SSU), where the held-out MRE is, is called "
@@ -602,7 +641,7 @@ with tempfile.TemporaryDirectory() as td:
         elif run in ("SRRP1", "SRRA1"):
             items = [(s, 3.0 if run == "SRRP1" else 2.0) for s in reads[run]]
         elif run == "SRRN1":
-            items.append((G["host"][5000:6000], 2.0))
+            items += [(G["host"][5000:6000], 2.0), (G["host"][7000:7300], 0.0)]
         put(site / "t4b", run, items)
     t1b = tmp / "t1b"
     shutil.copytree(t1_dir, t1b)
@@ -624,9 +663,13 @@ with tempfile.TemporaryDirectory() as td:
         check(lg["SRRP2"]["in_logan"] == "no" and lg["SRRP2"]["note"] == "not in Logan v1.2 (HTTP 404)" and
               lg["SRRH1"]["note"].startswith("HiFi") and lg["SRRH1"]["in_logan"] == "", "logan.tsv: runs left out")
         pm = json.loads((work / "t4b" / "pieces" / "SRRN1" / "pieces.json").read_text())
-        check(pm["unitigs"] == len(reads["SRRN1"]) + 1 and pm["pieces"] == len(reads["SRRN1"]) + 9 and
+        check(pm["unitigs"] == len(reads["SRRN1"]) + 2 and pm["unitigs_count_0"] == 1 and
+              pm["pieces"] == len(reads["SRRN1"]) + 9 and
               abs(pm["weight"] - (len(reads["SRRN1"]) + 2 * 970 / 120)) < 1e-3, f"SRRN1 pieces: {pm}")
         check(float(lg["SRRP1"]["weight"]) == 3 * len(reads["SRRP1"]), "SRRP1: weights of 3")
+        check(lg["SRRN1"]["unitigs_count_0"] == "1" and lg["SRRP2"]["unitigs_count_0"] == "" and
+              all(x["unitigs_count_0"] == "0" for x in lg.values() if x["run"] not in ("SRRN1", "SRRP2", "SRRH1")),
+              f"logan.tsv: counts of 0 {[(x['run'], x['unitigs_count_0']) for x in lg.values()]}")
         lv4 = {(x["test"], x["arm"], x["run"], x["lineage"]): x for x in read_tsv(out / "levels.tsv")}
         r1 = {(x["run"], x["lineage"]): x for x in raw1["lv"]}
         a, b = lv4[("T1", "full", "SRRP1", "CaGg")], r1[("SRRP1", "CaGg")]
@@ -658,6 +701,7 @@ with tempfile.TemporaryDirectory() as td:
               "| SRRA2 | T2 | CaMg/MRE | present | absent | yes | yes |" in md and
               "| SRRC1 | T2 | CaMg/MRE | low | low | no | no |" in md and
               "Positive runs left out: SRRP2 (not in Logan; present in raw reads)." in md, "T4.md: the switch at 20%")
+        check("Unitigs left out for a k-mer count of 0 (entry 17): 1, in SRRN1 (1)." in md, "T4.md: counts of 0")
         check("Logan holds 10 of the 12 runs" in md and "| SRRP2 | T1 | BEG34 B+ | not in Logan v1.2 (HTTP 404) |" in md
               and "| SRRH1 | T1 | BEG34 HiFi | HiFi: not repeated on Logan (entry 14) |" in md, "T4.md: runs")
 
@@ -681,7 +725,8 @@ with tempfile.TemporaryDirectory() as td:
 if fails:
     print("FAIL\n" + "\n".join(fails))
     sys.exit(1)
-print(f"PASS: {n_cases} unitigs cut into pieces; run_t4 end to end: with each read as a unitig, the same levels and "
+print(f"PASS: {n_cases} unitigs cut into pieces; unitigs with a count of 0 left out and counted, and headers with no "
+      "count stopped (entry 17); run_t4 end to end: with each read as a unitig, the same levels and "
       "calls as raw reads in T1 and both arms of T2, K2 failing for the same isolate and the switch at 0%; a rerun "
       "fetches and runs nothing; a cut-off download tried three times and fetched on the next run; with a positive "
       "missing, one without its symbiont, weights of 3, a long unitig and a HiFi run: runs left out and listed, calls "

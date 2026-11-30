@@ -24,7 +24,7 @@ Can we tell real endosymbionts from contaminants in public AMF sequencing data? 
 | `scripts/make_t2_silva.py` | Test T2: makes the SILVA removal list and the copy of SILVA without those sequences (entry 11). |
 | `scripts/run_t2.py` | Test T2: calls the MRE positives with the MRE references held out and kept in, and checks K2 (entry 11). |
 | `scripts/run_t3.py` | Test T3: makes kit-contaminant spikes with InSilicoSeq and adds them to the Ottawa runs, calls each spike, the lab kit spike and the outside sets, and checks K3 (entry 13). |
-| `scripts/run_t4.py` | Test T4: downloads Logan's unitigs for the T1 and T2 runs, cuts them into weighted pieces as long as the reads, does T1 and T2 again on them, compares with raw reads, and works out the Logan switch (entry 14). |
+| `scripts/run_t4.py` | Test T4: downloads Logan's unitigs for the T1 and T2 runs, cuts them into weighted pieces as long as the reads, does T1 and T2 again on them, compares with raw reads, and works out the Logan switch (entry 14); v0.2 leaves out, and counts, the rare unitigs with a k-mer count of 0 (entry 17). |
 | `scripts/run_t5.py` | Test T5: fetches the *L. elongata* AD073 wild-type and cured runs, processes them as T1 does, and reports the pair against `controls.tsv` (entry 15). |
 | `scripts/rescore_entry16.py` | Entry 16: gives Phase 0's calls with both lists of known clades, Phase 0's and the survey's (which counts GTDB's CGIF01 as CaMg/MRE), from the committed tables. |
 | `references/` | The reference lists (with the fungal mitochondria of entry 10 in `fungal_mitochondria.tsv`), `QUERIES.md` (how they were made) and `DATABASES.md` (database releases). |
@@ -243,6 +243,8 @@ nohup python scripts/run_t4.py --workdir ~/phase0-data --threads 30 --jobs 4 > ~
 ```
 
 It asks Logan which of the 55 short-read runs of T1 and T2 it holds (the two Hi-C runs of PRJNA1364746 came out after Logan's freeze, so they are likely missing), downloads their unitigs, `--jobs` at a time, and cuts each run's unitigs into pieces. A download is deleted once its pieces are made. The pieces stay in `~/phase0-data/t4/`; their size depends on the run, so keep an eye on free disk space. Then it does T1 and T2 again on the pieces, places only the SSU pieces not placed before, and compares with raw reads. It writes `t4/logan.tsv`, `t4/levels.tsv`, `t4/calls.tsv`, `t4/compare.tsv` and `t4/T4.md`; commit all five. If it stops, run the same command again: finished work is kept.
+
+Entry 17: Logan's files for a few runs hold a handful of unitigs with a k-mer count of 0 (`ka:f:0.0`). `run_t4.py` v0.2 leaves them out and counts them, in `logan.tsv` (column `unitigs_count_0`) and `T4.md`; a header with no count still stops it. Before v0.2, such a unitig stopped T4 with "a unitig header has no ka:f: count above 0"; with v0.2, run the same command again.
 
 ## Test T5 (entry 15)
 
