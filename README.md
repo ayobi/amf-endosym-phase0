@@ -14,7 +14,7 @@ Can we tell real endosymbionts from contaminants in public AMF sequencing data? 
 | `scripts/make_index.py` | Stage 0: builds the lineage table, the minimap2 indexes and the sylph database from the cleaned genomes (full and T2). |
 | `scripts/run_stage0a.py` | Stage 0a, step 1: fetches the first 20 million spots of each positive run, assigns them and works out the reference titer t (from v0.2 also again, with a new index). |
 | `scripts/get_marker_databases.py` | Stage 0a, step 2: downloads and checks the SingleM metapackage and SSUplex's profile files. |
-| `scripts/run_stage0a_m.py` | Stage 0a, step 2: runs SSUplex and SingleM on the step 1 reads and works out the marker share m. |
+| `scripts/run_stage0a_m.py` | Stage 0a, step 2: runs SSUplex and SingleM on the step 1 reads and works out the marker share m; v0.2 puts a file of more than 50 million reads through SSUplex in parts, which gives the same calls (entry 18; the route of T1 to T4 uses it too). |
 | `scripts/get_silva.py` | Downloads and checks SILVA 144 SSU Ref NR99 for SSU placement. |
 | `scripts/rescore_stage0a_m.py` | Stage 0a, step 2 rescored under the route rules of entries 7 and 8: places the symbiont's SSU reads with VSEARCH and works out m again. |
 | `scripts/rescore_m_entry10.py` | Stage 0a, step 2 under entry 10: aligns step 2's found reads again with the entry 10 index, applies the route rules of entries 7, 8 and 10, and works out m again. |
@@ -27,6 +27,7 @@ Can we tell real endosymbionts from contaminants in public AMF sequencing data? 
 | `scripts/run_t4.py` | Test T4: downloads Logan's unitigs for the T1 and T2 runs, cuts them into weighted pieces as long as the reads, does T1 and T2 again on them, compares with raw reads, and works out the Logan switch (entry 14); v0.2 leaves out, and counts, the rare unitigs with a k-mer count of 0 (entry 17). |
 | `scripts/run_t5.py` | Test T5: fetches the *L. elongata* AD073 wild-type and cured runs, processes them as T1 does, and reports the pair against `controls.tsv` (entry 15). |
 | `scripts/rescore_entry16.py` | Entry 16: gives Phase 0's calls with both lists of known clades, Phase 0's and the survey's (which counts GTDB's CGIF01 as CaMg/MRE), from the committed tables. |
+| `scripts/compare_entry18.py` | Entry 18: puts a run that T4 routed with one SSUplex run through SSUplex in parts, and checks that the calls are the same. |
 | `references/` | The reference lists (with the fungal mitochondria of entry 10 in `fungal_mitochondria.tsv`), `QUERIES.md` (how they were made) and `DATABASES.md` (database releases). |
 | `env/` | Conda environments for the toolchain. |
 | `stage0a/` | Stage 0a: the positive runs (`runs.tsv`), the fractions and t (step 1), and the marker shares and m (step 2); each measured again under later entries (`_entry7`, `_entry8`, `_entry10`). |
@@ -36,7 +37,8 @@ Can we tell real endosymbionts from contaminants in public AMF sequencing data? 
 | `t4/` | Test T4, once it has run: which runs Logan holds (`logan.tsv`), the levels and calls on Logan, every comparison with raw reads (`compare.tsv`) and `T4.md`. |
 | `t5/` | Test T5: the runs (`runs.tsv`) and, once T5 has run, the levels, the calls and `T5.md`. |
 | `entry16/` | Entry 16, once T5 is done: Phase 0's calls with both lists of known clades (`both_ways.tsv`, `ENTRY16.md`). |
-| `tests/` | Tests for the scripts (`check_clean.py`, `check_assign.py`, `check_stage0a.py` and `check_stage0a_m.py` need minimap2; `check_rescore.py` needs VSEARCH; `check_caller.py`, `check_rescore_entry10.py`, `check_t2.py`, `check_t3.py` and `check_t5.py` need both; `check_t4.py` needs both and zstd; `check_entry16.py` needs only Python). |
+| `entry18/` | Entry 18: SSUplex in parts against one SSUplex run, on a run T4 routed (`ENTRY18.md`). |
+| `tests/` | Tests for the scripts (`check_clean.py`, `check_assign.py`, `check_stage0a.py` and `check_stage0a_m.py` need minimap2; `check_rescore.py` needs VSEARCH; `check_caller.py`, `check_rescore_entry10.py`, `check_t2.py`, `check_t3.py` and `check_t5.py` need both; `check_t4.py` needs both and zstd; `check_entry16.py` and `check_entry18.py` need only Python). |
 
 ## Make the inventory
 
@@ -246,6 +248,15 @@ It asks Logan which of the 55 short-read runs of T1 and T2 it holds (the two Hi-
 
 Entry 17: Logan's files for a few runs hold a handful of unitigs with a k-mer count of 0 (`ka:f:0.0`). `run_t4.py` v0.2 leaves them out and counts them, in `logan.tsv` (column `unitigs_count_0`) and `T4.md`; a header with no count still stops it. Before v0.2, such a unitig stopped T4 with "a unitig header has no ka:f: count above 0"; with v0.2, run the same command again.
 
+Entry 18: SSUplex holds its whole input in memory, and it was killed on the two runs with the most pieces ("SSUplex on ... failed (exit -9)"). `run_stage0a_m.py` v0.2 puts a file of more than 50 million reads through SSUplex in parts of 50 million, a whole number of its nhmmer batches of 10,000, which gives the calls of a single run. Before T4 goes on, check that on a run T4 routed with one SSUplex run:
+
+```bash
+python tests/check_entry18.py
+python scripts/compare_entry18.py --workdir ~/phase0-data --run SRR6039996 --part-reads 1000000 --threads 16
+```
+
+It writes `entry18/ENTRY18.md`. If it says the same, commit entry 18, the code and `entry18/ENTRY18.md`, and run T4's command again: the two runs go on from their route, and the T4 log shows each SSUplex part.
+
 ## Test T5 (entry 15)
 
 Entry 15 (`PROTOCOL.md` section 10) sets the T5 runs (`t5/runs.tsv`) and how T5 reads its result. Commit entry 15, `t5/runs.tsv` and the code. T5 needs only t and m of entry 10, so it can run any time; it uses the same CPUs as the other tests, so start it when the server is free, for example after T1. It reuses whatever SSU placements T1 to T4 have made by then.
@@ -330,4 +341,5 @@ python tests/check_t3.py        # needs minimap2 and VSEARCH
 python tests/check_t4.py        # needs minimap2, VSEARCH and zstd
 python tests/check_t5.py        # needs minimap2 and VSEARCH
 python tests/check_entry16.py   # needs only Python
+python tests/check_entry18.py   # needs only Python
 ```
