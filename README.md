@@ -20,9 +20,9 @@ Can we tell real endosymbionts from contaminants in public AMF sequencing data? 
 | `scripts/rescore_m_entry10.py` | Stage 0a, step 2 under entry 10: aligns step 2's found reads again with the entry 10 index, applies the route rules of entries 7, 8 and 10, and works out m again. |
 | `scripts/assign_reads.py` | Counts the reads of one run per lineage (`PROTOCOL.md` 4.1), writes the reads that go on to SingleM and SSUplex, and (from v0.2) how the mapped reads spread over each bacterial genome; v0.3 also saves the bit sets behind that, so two read sets can be combined (entry 13); v0.4 can add up weights instead of counting reads, for T4 (entry 14). |
 | `scripts/call_lineages.py` | The caller: route-read labels and lineages, levels, cross-talk and the spread check, evidence and calls (`PROTOCOL.md` 4.1, entries 7 to 10); v0.3 also holds the survey's list of known clades, used only when asked for (entry 16). |
-| `scripts/run_t1.py` | Test T1: fetches and assigns the runs, runs the route, places the SSU reads, runs sylph, makes the calls and checks K1 (v0.2: again under entry 10). |
+| `scripts/run_t1.py` | Test T1: fetches and assigns the runs, runs the route, places the SSU reads, runs sylph, makes the calls and checks K1 (v0.2: again under entry 10; v0.3 holds placements in less memory, entry 19). |
 | `scripts/make_t2_silva.py` | Test T2: makes the SILVA removal list and the copy of SILVA without those sequences (entry 11). |
-| `scripts/run_t2.py` | Test T2: calls the MRE positives with the MRE references held out and kept in, and checks K2 (entry 11). |
+| `scripts/run_t2.py` | Test T2: calls the MRE positives with the MRE references held out and kept in, and checks K2 (entry 11; v0.2 reads earlier placements only for the queries asked, entry 19). |
 | `scripts/run_t3.py` | Test T3: makes kit-contaminant spikes with InSilicoSeq and adds them to the Ottawa runs, calls each spike, the lab kit spike and the outside sets, and checks K3 (entry 13). |
 | `scripts/run_t4.py` | Test T4: downloads Logan's unitigs for the T1 and T2 runs, cuts them into weighted pieces as long as the reads, does T1 and T2 again on them, compares with raw reads, and works out the Logan switch (entry 14); v0.2 leaves out, and counts, the rare unitigs with a k-mer count of 0 (entry 17). |
 | `scripts/run_t5.py` | Test T5: fetches the *L. elongata* AD073 wild-type and cured runs, processes them as T1 does, and reports the pair against `controls.tsv` (entry 15). |
@@ -38,7 +38,7 @@ Can we tell real endosymbionts from contaminants in public AMF sequencing data? 
 | `t5/` | Test T5: the runs (`runs.tsv`) and, once T5 has run, the levels, the calls and `T5.md`. |
 | `entry16/` | Entry 16, once T5 is done: Phase 0's calls with both lists of known clades (`both_ways.tsv`, `ENTRY16.md`). |
 | `entry18/` | Entry 18: SSUplex in parts against one SSUplex run, on a run T4 routed (`ENTRY18.md`). |
-| `tests/` | Tests for the scripts (`check_clean.py`, `check_assign.py`, `check_stage0a.py` and `check_stage0a_m.py` need minimap2; `check_rescore.py` needs VSEARCH; `check_caller.py`, `check_rescore_entry10.py`, `check_t2.py`, `check_t3.py` and `check_t5.py` need both; `check_t4.py` needs both and zstd; `check_entry16.py` and `check_entry18.py` need only Python). |
+| `tests/` | Tests for the scripts (`check_clean.py`, `check_assign.py`, `check_stage0a.py` and `check_stage0a_m.py` need minimap2; `check_rescore.py` needs VSEARCH; `check_caller.py`, `check_rescore_entry10.py`, `check_t2.py`, `check_t3.py` and `check_t5.py` need both; `check_t4.py` needs both and zstd; `check_entry16.py`, `check_entry18.py` and `check_entry19.py` need only Python). |
 
 ## Make the inventory
 
@@ -257,6 +257,8 @@ python scripts/compare_entry18.py --workdir ~/phase0-data --run SRR6039996 --par
 
 It writes `entry18/ENTRY18.md`. If it says the same, commit entry 18, the code and `entry18/ENTRY18.md`, and run T4's command again: the two runs go on from their route, and the T4 log shows each SSUplex part.
 
+Entry 19: VSEARCH keeps every tied top hit, and T4's short SSU pieces tie with thousands of SILVA sequences. Held one by one, together with every placement made before, they filled the memory, and the kernel stopped T4 during placement. `run_t1.py` v0.3 and `run_t2.py` v0.2 hold the same hits in far less memory. Check with `python tests/check_entry19.py`, commit entry 19 and the code, and run T4's command again: the finished placement batches are kept.
+
 ## Test T5 (entry 15)
 
 Entry 15 (`PROTOCOL.md` section 10) sets the T5 runs (`t5/runs.tsv`) and how T5 reads its result. Commit entry 15, `t5/runs.tsv` and the code. T5 needs only t and m of entry 10, so it can run any time; it uses the same CPUs as the other tests, so start it when the server is free, for example after T1. It reuses whatever SSU placements T1 to T4 have made by then.
@@ -342,4 +344,5 @@ python tests/check_t4.py        # needs minimap2, VSEARCH and zstd
 python tests/check_t5.py        # needs minimap2 and VSEARCH
 python tests/check_entry16.py   # needs only Python
 python tests/check_entry18.py   # needs only Python
+python tests/check_entry19.py   # needs only Python
 ```

@@ -11,6 +11,10 @@ first 20,000,000 spots) and with the outputs SSUplex and SingleM made in stage 0
 In each arm the found reads are aligned again with that arm's index, the routed ones are labelled,
 organelle DNA and split reads leave the route, and sylph runs against that arm's database.
 
+v0.2 (section 10, entry 19) only holds placements in less memory: placements made before are read only for
+the queries asked for, each folder once, and equal top hits are one object (run_t1.py v0.3). The hits are
+the same.
+
 SSU placement. Every routed SSU piece of either arm is placed against all of SILVA with entry 8's command
 (placements made before with that command, in stage 0a and in T1, are used again). For the held-out arm,
 a piece's top hits against SILVA without the removed sequences follow from those: VSEARCH compares the
@@ -58,7 +62,7 @@ import rescore_stage0a_m as R      # noqa: E402  SSU pieces, sequence ids, taxon
 import run_stage0a_m as M2         # noqa: E402  tables
 import run_t1 as T                 # noqa: E402  the T1 pipeline, run here per arm
 
-__version__ = "0.1"
+__version__ = "0.2"
 
 ARMS = ("held_out", "kept_in")
 ARM_NAME = {"held_out": "held out (scored)", "kept_in": "kept in (reported)"}
@@ -117,31 +121,36 @@ def mre_reads(view):
 
 # ------------------------------------------------------------------- placement ---
 
-def read_batches(dirs):
-    """(ids placed, id -> [(target, identity)]) from folders of finished VSEARCH batches."""
-    done, hits = set(), defaultdict(list)
+def read_batches(dirs, wanted=None):
+    """(ids placed, id -> [(target, identity)]) from folders of finished VSEARCH batches. A query placed in
+    more than one folder takes its hits from the first. With `wanted`, only those queries are kept (entry 19:
+    T4 needs only the queries it places). A folder given twice is read once."""
+    done, hits, seen = set(), defaultdict(list), set()
     for d in dirs:
-        if not d.exists():
+        if not d.exists() or d.resolve() in seen:
             continue
+        seen.add(d.resolve())
         for fa in sorted(d.glob("batch_*.fa")):
             tsv = fa.with_suffix(".tsv")
             if not tsv.exists():
                 continue
             ids = [line[1:].strip() for line in open(fa) if line.startswith(">")]
-            new = [q for q in ids if q not in done]
+            new = [q for q in ids if q not in done and (wanted is None or q in wanted)]
+            if not new:
+                continue
             done.update(new)
             new = set(new)
             for line in open(tsv):
                 q, t, i = line.rstrip("\n").split("\t")
                 if q in new:
-                    hits[q].append((t, float(i)))
+                    hits[q].append(T.hit(t, i))
     return done, hits
 
 
 def placements(queries, bdir, fasta, args, log, also=()):
     """Entry 8's VSEARCH command against `fasta` for every query that neither the folders in `also` nor
     bdir hold yet; returns id -> [(target, identity)] for every query."""
-    done, before = read_batches(also)
+    done, before = read_batches(also, queries.keys())
     a = copy.copy(args)
     a.silva_fasta = str(fasta)
     new = T.place({q: s for q, s in queries.items() if q not in done}, bdir, a, log)

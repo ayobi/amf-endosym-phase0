@@ -2,7 +2,9 @@
 """Test T1, the paired positive and negative (PROTOCOL.md sections 5 and 6; section 10, entries 9 and 10).
 
 v0.2 runs T1 again under entry 10: the entry 10 index, t and m measured again with it, and the new route
-rules and spread check. For every run in t1/runs.tsv:
+rules and spread check. v0.3 (section 10, entry 19) only holds placements in less memory: a top hit equal to
+one already read (the same SILVA sequence and identity) is kept as that one object; the hits are the same.
+For every run in t1/runs.tsv:
   1. reads and read assignment: the first 20,000,000 spots (the HiFi run: 1,000,000 reads), fetched
      with fastq-dump (reads an earlier T1 run fetched are used again) and assigned with assign_reads.py
      against the full index. Runs marked reuse=stage0a use stage 0a's reads, and its counts with the
@@ -62,7 +64,7 @@ import get_silva as GS             # noqa: E402  VSEARCH version
 import rescore_stage0a_m as R      # noqa: E402  entry 8's VSEARCH command, SSU pieces
 import run_stage0a_m as M2         # noqa: E402  step 2's route functions
 
-__version__ = "0.2"
+__version__ = "0.3"
 
 WORK_NAME, STAGE0A_WORK = "t1_entry10", "stage0a_entry10"                 # entry 10
 OUT_LEVELS, OUT_CALLS, OUT_MD = "levels_entry10.tsv", "calls_entry10.tsv", "T1_ENTRY10.md"
@@ -269,6 +271,17 @@ def singlem_taxonomies(rdir, wanted):
     return tx
 
 
+HITS = {}   # every (target, identity) top hit read so far, once
+
+
+def hit(target, identity):
+    """A top hit, (target, identity), as the one object kept for all equal hits (entry 19). VSEARCH keeps
+    every tied top hit, and a short SSU piece can tie with thousands of SILVA sequences: held one by one,
+    T4's ties filled the memory."""
+    k = (sys.intern(target), float(identity))
+    return HITS.setdefault(k, k)
+
+
 def place(queries, bdir, args, log):
     """VSEARCH with entry 8's command on every query not placed yet, in batches of R.BATCH; returns
     id -> [(target, identity)], the top hits."""
@@ -281,7 +294,7 @@ def place(queries, bdir, args, log):
         done.update(line[1:].strip() for line in open(fa) if line.startswith(">"))
         for line in open(fa.with_suffix(".tsv")):
             q, t, i = line.rstrip("\n").split("\t")
-            hits[q].append((t, float(i)))
+            hits[q].append(hit(t, i))
     todo = [q for q in queries if q not in done]
     k = 1 + max((int(fa.stem.split("_")[1]) for fa in bdir.glob("batch_*.fa")), default=0)
     n_batches = (len(todo) + R.BATCH - 1) // R.BATCH
@@ -305,7 +318,7 @@ def place(queries, bdir, args, log):
         os.replace(part, out)
         for line in open(out):
             q, t, i = line.rstrip("\n").split("\t")
-            hits[q].append((t, float(i)))
+            hits[q].append(hit(t, i))
         secs = time.time() - t0
         print(f"  batch {j}/{n_batches}: {len(chunk)} sequences in {secs / 60:.1f} min; about "
               f"{secs * (n_batches - j) / 3600:.1f} h left", flush=True)
