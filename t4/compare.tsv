@@ -1,0 +1,919 @@
+what	test	arm	run_or_unit	lineage	raw	logan	raw_n	logan_n	same	note
+level	T1	full	SRR10215375	Aquipseudomonas (route)	low	absent	7.0	25.9	no	
+level	T1	full	SRR10215375	CGIF01 (route)	low	none	9.0		no	
+level	T1	full	SRR10215375	CaGg	present	present	379799.0	817480.0	yes	
+level	T1	full	SRR10215375	Glomeribacter (route)	present	low	117.0	48.4	no	
+level	T1	full	SRR10215375	novel (SingleM)	low	absent	33.0	9.8	no	
+level	T1	full	SRR10215376	CGIF01 (route)	low	none	14.0		no	
+level	T1	full	SRR10215376	CaGg	present	present	375821.0	798912.8	yes	
+level	T1	full	SRR10215376	Glomeribacter (route)	present	low	78.0	42.4	no	
+level	T1	full	SRR10215376	Lentzea (route)	absent	low	4.0	24.1	no	
+level	T1	full	SRR10215376	novel (SingleM)	low	absent	34.0	5.0	no	
+level	T1	full	SRR10215377	Aquipseudomonas (route)	low	absent	9.0	1.6	no	
+level	T1	full	SRR10215377	CaGg	present	present	485853.0	1499294.6	yes	
+level	T1	full	SRR10215377	Glomeribacter (route)	present	absent	58.0	18.7	no	
+level	T1	full	SRR10215377	Lentzea (route)	low	absent	10.0	14.6	no	
+level	T1	full	SRR10215377	novel (SingleM)	low	absent	19.0	7.7	no	
+level	T1	full	SRR15311771	Obscuribacter (route)	low	low	9.0	34.7	yes	
+level	T1	full	SRR15311771	SM1A02 (route)	low	low	15.0	28.3	yes	
+level	T1	full	SRR15311771	Sandaracinus (route)	low	low	37.0	55.3	yes	
+level	T1	full	SRR15311771	Streptococcus (route)	low	absent	8.0	0.3	no	
+level	T1	full	SRR15311774	Brevibacillus (route)	low	absent	10.0	6.7	no	
+level	T1	full	SRR15311774	Streptococcus (route)	low	absent	11.0	1.6	no	
+level	T1	full	SRR15311775	Paenibacillus (route)	low	absent	10.0	8.5	no	
+level	T1	full	SRR15311775	Streptococcus (route)	low	low	6.0	14.5	yes	
+level	T1	full	SRR15311776	Aliineobacillus (route)	low	absent	6.0	4.3	no	
+level	T1	full	SRR15311776	Azospirillum (route)	low	absent	8.0	10.4	no	
+level	T1	full	SRR15311776	Bdellovibrio (route)	low	absent	8.0	10.2	no	
+level	T1	full	SRR15311776	Bradyrhizobium	low	absent	3849.0	3145.4	no	
+level	T1	full	SRR15311776	Caulifigura (route)	low	low	29.0	37.1	yes	
+level	T1	full	SRR15311776	Cephaloticoccus (route)	low	low	20.0	35.9	yes	
+level	T1	full	SRR15311776	Desertibaculum (route)	low	low	11.0	16.1	yes	
+level	T1	full	SRR15311776	Emticicia (route)	low	low	52.0	38.2	yes	
+level	T1	full	SRR15311776	Flavobacterium (route)	low	absent	30.0	2.7	no	
+level	T1	full	SRR15311776	Frigoriglobus (route)	low	none	19.0		no	
+level	T1	full	SRR15311776	Kuafuhalomonas (route)	low	low	9.0	44.2	yes	
+level	T1	full	SRR15311776	Limnoglobus (route)	present	low	81.0	84.3	no	
+level	T1	full	SRR15311776	Nannocystis (route)	present	absent	53.0	5.4	no	
+level	T1	full	SRR15311776	Neoroseomonas (route)	low	absent	7.0	0.0	no	
+level	T1	full	SRR15311776	Obscuribacter (route)	present	low	62.0	51.8	no	
+level	T1	full	SRR15311776	Paludibaculum (route)	low	low	6.0	14.4	yes	
+level	T1	full	SRR15311776	Panacibacter (route)	low	none	8.0		no	
+level	T1	full	SRR15311776	Pararhizobium (route)	low	absent	8.0	0.0	no	
+level	T1	full	SRR15311776	Planctopirus (route)	low	low	45.0	14.7	yes	
+level	T1	full	SRR15311776	Protochlamydia (route)	low	low	23.0	14.3	yes	
+level	T1	full	SRR15311776	SH3-11 (route)	low	low	10.0	25.9	yes	
+level	T1	full	SRR15311776	SM1A02 (route)	low	low	12.0	19.6	yes	
+level	T1	full	SRR15311776	Streptococcus (route)	low	low	9.0	23.9	yes	
+level	T1	full	SRR15311776	Urbifossiella (route)	low	low	14.0	32.9	yes	
+level	T1	full	SRR15311776	novel (SSU)	low	absent	13.0	3.6	no	
+level	T1	full	SRR15311777	Brevibacillus (route)	low	absent	18.0	7.6	no	
+level	T1	full	SRR15311777	Cohnella (route)	low	low	18.0	30.2	yes	
+level	T1	full	SRR15311778	Cohnella (route)	low	absent	7.0	6.6	no	
+level	T1	full	SRR15311778	Streptococcus (route)	low	low	6.0	19.6	yes	
+level	T1	full	SRR15311779	Cohnella (route)	low	low	26.0	20.7	yes	
+level	T1	full	SRR15311779	Streptococcus (route)	absent	low	5.0	18.3	no	
+level	T1	full	SRR1659836	Burkholderia-Caballeronia-Paraburkholderia (route)	low	absent	6.0	0.7	no	
+level	T1	full	SRR1659836	CaGg	present	present	65154.0	30610.8	yes	
+level	T1	full	SRR1659836	Glomeribacter (route)	absent	low	4.0	9.7	no	
+level	T1	full	SRR1659836	Phototrophicus (route)	low	none	5.0		no	
+level	T1	full	SRR1659837	CaGg	low	low	22666.0	11014.5	yes	
+level	T1	full	SRR1659837	Glomeribacter (route)	low	low	6.0	6.9	yes	
+level	T1	full	SRR1659838	Aliineobacillus (route)	low	absent	14.0	1.1	no	
+level	T1	full	SRR1659838	Burkholderia-Caballeronia-Paraburkholderia (route)	low	absent	5.0	0.5	no	
+level	T1	full	SRR1659838	CaGg	low	low	30286.0	13154.7	yes	
+level	T1	full	SRR1659838	Glomeribacter (route)	low	low	5.0	5.3	yes	
+level	T1	full	SRR1659838	Gordoniibacillus (route)	present	absent	74.0	3.2	no	
+level	T1	full	SRR1659839	Aliineobacillus (route)	low	absent	5.0	0.7	no	
+level	T1	full	SRR1659840	CaGg	low	low	9618.0	7795.8	yes	
+level	T1	full	SRR1659840	Cutibacterium (route)	low	absent	4.0	0.0	no	
+level	T1	full	SRR1659841	CaGg	low	low	11505.0	8519.5	yes	
+level	T1	full	SRR1659841	Corynebacterium (route)	low	absent	3.0	0.4	no	
+level	T1	full	SRR1659841	Cutibacterium (route)	low	absent	7.0	0.5	no	
+level	T1	full	SRR1659842	CaGg	present	low	23552.0	9768.9	no	
+level	T1	full	SRR1659842	Glomeribacter (route)	low	present	3.0	257.7	no	
+level	T1	full	SRR1659843	Lichenibacterium (route)	low	absent	3.0	0.4	no	
+level	T1	full	SRR1659843	Nitrospira (route)	absent	low	2.0	3.7	no	
+level	T1	full	SRR1659843	Pseudomonas (route)	low	absent	4.0	0.9	no	
+level	T1	full	SRR1659844	Actinomyces (route)	low	absent	3.0	1.4	no	
+level	T1	full	SRR1659846	Alicyclobacillus (route)	low	absent	4.0	0.8	no	
+level	T1	full	SRR1659846	CaGg	low	low	12269.0	7837.1	yes	
+level	T1	full	SRR1659846	Cutibacterium (route)	low	absent	3.0	0.9	no	
+level	T1	full	SRR1659846	Glomeribacter (route)	low	low	3.0	4.8	yes	
+level	T1	full	SRR1659846	Onobrychidicola (route)	low	low	4.0	2.1	yes	
+level	T1	full	SRR1659846	Pedomicrobium (route)	low	low	4.0	3.0	yes	
+level	T1	full	SRR1659847	Acinetobacter (route)	present	low	43.0	9.4	no	
+level	T1	full	SRR1659847	Actinomyces (route)	low	absent	8.0	1.5	no	
+level	T1	full	SRR1659847	Aeromonas (route)	low	absent	5.0	0.0	no	
+level	T1	full	SRR1659847	Aliineobacillus (route)	low	absent	3.0	0.0	no	
+level	T1	full	SRR1659847	Bradyrhizobium	low	absent	3432.0	1656.9	no	
+level	T1	full	SRR1659847	CaGg	present	low	21217.0	8973.6	no	
+level	T1	full	SRR1659847	Corynebacterium (route)	present	present	38.0	24.8	yes	
+level	T1	full	SRR1659847	Cutibacterium (route)	low	absent	12.0	0.0	no	
+level	T1	full	SRR1659847	Escherichia-Shigella (route)	low	absent	4.0	0.0	no	
+level	T1	full	SRR1659847	Glomeribacter (route)	low	present	4.0	83.6	no	
+level	T1	full	SRR1659847	Kaistella (route)	low	absent	3.0	2.1	no	
+level	T1	full	SRR1659847	Klebsiella (route)	low	absent	4.0	2.2	no	
+level	T1	full	SRR1659847	Microbacterium (route)	low	absent	3.0	0.0	no	
+level	T1	full	SRR1659847	Paracoccus (route)	low	low	10.0	3.5	yes	
+level	T1	full	SRR1659847	Porphyromonas (route)	low	absent	4.0	1.9	no	
+level	T1	full	SRR1659847	Pseudoclavibacter (route)	low	low	4.0	3.2	yes	
+level	T1	full	SRR1659847	Pseudomonas	low	low	9204.0	2214.1	yes	
+level	T1	full	SRR1659847	Pseudomonas (route)	present	low	31.0	2.8	no	
+level	T1	full	SRR1659847	Psychrobacter (route)	low	absent	3.0	0.0	no	
+level	T1	full	SRR1659847	Solibacter (route)	low	absent	4.0	2.2	no	
+level	T1	full	SRR1659847	novel (SSU)	low	absent	4.0	0.0	no	
+level	T1	full	SRR1659848	Acinetobacter (route)	low	absent	3.0	0.0	no	
+level	T1	full	SRR1659848	Corynebacterium (route)	low	absent	3.0	1.8	no	
+level	T1	full	SRR1659848	Cutibacterium (route)	low	absent	3.0	0.0	no	
+level	T1	full	SRR1659850	Cutibacterium (route)	low	absent	4.0	0.0	no	
+level	T1	full	SRR1659850	Pseudomonas (route)	low	absent	3.0	0.0	no	
+level	T1	full	SRR1659850	Streptococcus (route)	low	absent	9.0	0.0	no	
+level	T1	full	SRR1659851	Pseudomonas (route)	low	absent	6.0	0.1	no	
+level	T1	full	SRR1659851	Streptococcus (route)	low	low	3.0	3.9	yes	
+level	T1	full	SRR1659852	Methylobacterium (route)	low	low	3.0	3.5	yes	
+level	T1	full	SRR1659852	Streptococcus (route)	low	low	5.0	4.6	yes	
+level	T1	full	SRR1659853	Spencerbrownia (route)	low	absent	3.0	0.7	no	
+level	T1	full	SRR1659853	Streptococcus (route)	low	absent	5.0	0.0	no	
+level	T1	full	SRR36103000	Aquipseudomonas (route)	low	absent	12.0	43.1	no	its BioProject has runs left out (cross-talk)
+level	T1	full	SRR36103000	novel (SingleM)	low	absent	11.0	24.4	no	its BioProject has runs left out (cross-talk)
+level	T1	full	SRR6249698	CaGg	low	present	7733.0	21618.5	no	
+level	T1	full	SRR6249699	CaGg	present	present	45578.0	66813.0	yes	
+level	T1	full	SRR6249699	Pseudomonas	low	absent	28963.0	1923.1	no	
+level	T1	full	SRR6249699	Stenotrophomonas	low	absent	5358.0	387.0	no	
+level	T1	full	SRR6249700	CaGg	present	present	49030.0	66746.9	yes	
+level	T1	full	SRR6249700	Pseudomonas	present	absent	38616.0	1911.9	no	
+level	T1	full	SRR6249700	Stenotrophomonas	low	absent	7976.0	432.1	no	
+level	T1	full	SRR6249701	CaGg	present	present	46852.0	75738.7	yes	
+level	T1	full	SRR6249701	Pseudomonas	present	absent	40251.0	1909.1	no	
+level	T1	full	SRR6249701	Stenotrophomonas	low	absent	8549.0	470.2	no	
+level	T1	full	SRR9002096	CaGg	low	low	36345.0	27698.0	yes	
+level	T1	full	SRR9002097	Bradyrhizobium	low	absent	11317.0	2685.2	no	
+level	T1	full	SRR9002097	CaGg	low	low	27546.0	22940.0	yes	
+level	T1	full	SRR9002097	Herbaspirillum	low	absent	16993.0	1233.4	no	
+level	T1	full	SRR9002097	Sphingomonas	low	absent	26277.0	2576.5	no	
+level	T1	full	SRR9002099	CaGg	low	low	20815.0	19722.3	yes	
+call	T1	full	BEG34 B+	Acinetobacter (route)	absent	absent			n/a	not compared, runs left out: SRR36098601 (not in Logan)
+call	T1	full	BEG34 B+	Actinomyces (route)	absent	absent			n/a	not compared, runs left out: SRR36098601 (not in Logan)
+call	T1	full	BEG34 B+	Aeromonas (route)	absent	absent			n/a	not compared, runs left out: SRR36098601 (not in Logan)
+call	T1	full	BEG34 B+	Alicyclobacillus (route)	absent	absent			n/a	not compared, runs left out: SRR36098601 (not in Logan)
+call	T1	full	BEG34 B+	Aliineobacillus (route)	absent	absent			n/a	not compared, runs left out: SRR36098601 (not in Logan)
+call	T1	full	BEG34 B+	Aquipseudomonas (route)	unresolved	absent			n/a	not compared, runs left out: SRR36098601 (not in Logan)
+call	T1	full	BEG34 B+	Azospirillum (route)	absent	absent			n/a	not compared, runs left out: SRR36098601 (not in Logan)
+call	T1	full	BEG34 B+	Bdellovibrio (route)	absent	absent			n/a	not compared, runs left out: SRR36098601 (not in Logan)
+call	T1	full	BEG34 B+	Bradyrhizobium	absent	absent			n/a	not compared, runs left out: SRR36098601 (not in Logan)
+call	T1	full	BEG34 B+	Brevibacillus (route)	absent	absent			n/a	not compared, runs left out: SRR36098601 (not in Logan)
+call	T1	full	BEG34 B+	Burkholderia-Caballeronia-Paraburkholderia (route)	absent	absent			n/a	not compared, runs left out: SRR36098601 (not in Logan)
+call	T1	full	BEG34 B+	CGIF01 (route)	unresolved	none			n/a	not compared, runs left out: SRR36098601 (not in Logan)
+call	T1	full	BEG34 B+	CaGg	resident	resident			n/a	not compared, runs left out: SRR36098601 (not in Logan)
+call	T1	full	BEG34 B+	Caulifigura (route)	absent	absent			n/a	not compared, runs left out: SRR36098601 (not in Logan)
+call	T1	full	BEG34 B+	Cephaloticoccus (route)	absent	absent			n/a	not compared, runs left out: SRR36098601 (not in Logan)
+call	T1	full	BEG34 B+	Corynebacterium (route)	absent	absent			n/a	not compared, runs left out: SRR36098601 (not in Logan)
+call	T1	full	BEG34 B+	Cutibacterium (route)	absent	absent			n/a	not compared, runs left out: SRR36098601 (not in Logan)
+call	T1	full	BEG34 B+	Desertibaculum (route)	absent	absent			n/a	not compared, runs left out: SRR36098601 (not in Logan)
+call	T1	full	BEG34 B+	Emticicia (route)	absent	absent			n/a	not compared, runs left out: SRR36098601 (not in Logan)
+call	T1	full	BEG34 B+	Escherichia-Shigella (route)	absent	absent			n/a	not compared, runs left out: SRR36098601 (not in Logan)
+call	T1	full	BEG34 B+	Flavobacterium (route)	absent	absent			n/a	not compared, runs left out: SRR36098601 (not in Logan)
+call	T1	full	BEG34 B+	Frigoriglobus (route)	absent	none			n/a	not compared, runs left out: SRR36098601 (not in Logan)
+call	T1	full	BEG34 B+	Fusicatenibacter (route)	unresolved	absent			n/a	not compared, runs left out: SRR36098601 (not in Logan)
+call	T1	full	BEG34 B+	Glomeribacter (route)	resident	resident			n/a	not compared, runs left out: SRR36098601 (not in Logan)
+call	T1	full	BEG34 B+	Gordoniibacillus (route)	absent	absent			n/a	not compared, runs left out: SRR36098601 (not in Logan)
+call	T1	full	BEG34 B+	Kaistella (route)	absent	absent			n/a	not compared, runs left out: SRR36098601 (not in Logan)
+call	T1	full	BEG34 B+	Klebsiella (route)	absent	absent			n/a	not compared, runs left out: SRR36098601 (not in Logan)
+call	T1	full	BEG34 B+	Kuafuhalomonas (route)	absent	absent			n/a	not compared, runs left out: SRR36098601 (not in Logan)
+call	T1	full	BEG34 B+	Lentzea (route)	unresolved	unresolved			n/a	not compared, runs left out: SRR36098601 (not in Logan)
+call	T1	full	BEG34 B+	Limnoglobus (route)	absent	absent			n/a	not compared, runs left out: SRR36098601 (not in Logan)
+call	T1	full	BEG34 B+	Microbacterium (route)	absent	absent			n/a	not compared, runs left out: SRR36098601 (not in Logan)
+call	T1	full	BEG34 B+	Nannocystis (route)	absent	absent			n/a	not compared, runs left out: SRR36098601 (not in Logan)
+call	T1	full	BEG34 B+	Neoroseomonas (route)	absent	absent			n/a	not compared, runs left out: SRR36098601 (not in Logan)
+call	T1	full	BEG34 B+	Obscuribacter (route)	absent	absent			n/a	not compared, runs left out: SRR36098601 (not in Logan)
+call	T1	full	BEG34 B+	Onobrychidicola (route)	absent	absent			n/a	not compared, runs left out: SRR36098601 (not in Logan)
+call	T1	full	BEG34 B+	Paenibacillus (route)	absent	absent			n/a	not compared, runs left out: SRR36098601 (not in Logan)
+call	T1	full	BEG34 B+	Paludibaculum (route)	absent	absent			n/a	not compared, runs left out: SRR36098601 (not in Logan)
+call	T1	full	BEG34 B+	Panacibacter (route)	absent	none			n/a	not compared, runs left out: SRR36098601 (not in Logan)
+call	T1	full	BEG34 B+	Paracoccus (route)	absent	absent			n/a	not compared, runs left out: SRR36098601 (not in Logan)
+call	T1	full	BEG34 B+	Pararhizobium (route)	absent	absent			n/a	not compared, runs left out: SRR36098601 (not in Logan)
+call	T1	full	BEG34 B+	Pedomicrobium (route)	absent	absent			n/a	not compared, runs left out: SRR36098601 (not in Logan)
+call	T1	full	BEG34 B+	Phototrophicus (route)	absent	none			n/a	not compared, runs left out: SRR36098601 (not in Logan)
+call	T1	full	BEG34 B+	Planctopirus (route)	absent	absent			n/a	not compared, runs left out: SRR36098601 (not in Logan)
+call	T1	full	BEG34 B+	Porphyromonas (route)	absent	absent			n/a	not compared, runs left out: SRR36098601 (not in Logan)
+call	T1	full	BEG34 B+	Protochlamydia (route)	absent	absent			n/a	not compared, runs left out: SRR36098601 (not in Logan)
+call	T1	full	BEG34 B+	Pseudoclavibacter (route)	absent	absent			n/a	not compared, runs left out: SRR36098601 (not in Logan)
+call	T1	full	BEG34 B+	Pseudomonas	absent	absent			n/a	not compared, runs left out: SRR36098601 (not in Logan)
+call	T1	full	BEG34 B+	Pseudomonas (route)	absent	absent			n/a	not compared, runs left out: SRR36098601 (not in Logan)
+call	T1	full	BEG34 B+	Psychrobacter (route)	absent	absent			n/a	not compared, runs left out: SRR36098601 (not in Logan)
+call	T1	full	BEG34 B+	SH3-11 (route)	absent	absent			n/a	not compared, runs left out: SRR36098601 (not in Logan)
+call	T1	full	BEG34 B+	SM1A02 (route)	absent	absent			n/a	not compared, runs left out: SRR36098601 (not in Logan)
+call	T1	full	BEG34 B+	Solibacter (route)	absent	absent			n/a	not compared, runs left out: SRR36098601 (not in Logan)
+call	T1	full	BEG34 B+	Streptococcus (route)	absent	absent			n/a	not compared, runs left out: SRR36098601 (not in Logan)
+call	T1	full	BEG34 B+	Thauera (route)	unresolved	absent			n/a	not compared, runs left out: SRR36098601 (not in Logan)
+call	T1	full	BEG34 B+	Urbifossiella (route)	absent	absent			n/a	not compared, runs left out: SRR36098601 (not in Logan)
+call	T1	full	BEG34 B+	novel (SSU)	absent	absent			n/a	not compared, runs left out: SRR36098601 (not in Logan)
+call	T1	full	BEG34 B+	novel (SingleM)	unresolved	absent			n/a	not compared, runs left out: SRR36098601 (not in Logan)
+call	T1	full	BEG34 B-	Acinetobacter (route)	absent	absent			yes	
+call	T1	full	BEG34 B-	Actinomyces (route)	absent	absent			yes	
+call	T1	full	BEG34 B-	Aquipseudomonas (route)	unresolved	absent			no	
+call	T1	full	BEG34 B-	Corynebacterium (route)	absent	absent			yes	
+call	T1	full	BEG34 B-	Cutibacterium (route)	absent	absent			yes	
+call	T1	full	BEG34 B-	Lichenibacterium (route)	absent	absent			yes	
+call	T1	full	BEG34 B-	Methylobacterium (route)	absent	absent			yes	
+call	T1	full	BEG34 B-	Nitrospira (route)	absent	absent			yes	
+call	T1	full	BEG34 B-	Obscuribacter (route)	absent	absent			yes	
+call	T1	full	BEG34 B-	Pseudomonas (route)	absent	absent			yes	
+call	T1	full	BEG34 B-	SM1A02 (route)	absent	absent			yes	
+call	T1	full	BEG34 B-	Sandaracinus (route)	absent	absent			yes	
+call	T1	full	BEG34 B-	Spencerbrownia (route)	absent	absent			yes	
+call	T1	full	BEG34 B-	Streptococcus (route)	absent	absent			yes	
+call	T1	full	BEG34 B-	novel (SingleM)	unresolved	absent			no	
+call	T1	full	BEG34 HiFi	CaGg	unresolved	none			n/a	not compared, runs left out: SRR36031820 (HiFi)
+call	T1	full	BEG34 JGI EM	Bradyrhizobium	contaminant	no call			no	
+call	T1	full	BEG34 JGI EM	CaGg	unresolved	unresolved			yes	
+call	T1	full	BEG34 JGI EM	Herbaspirillum	contaminant	no call			no	
+call	T1	full	BEG34 JGI EM	Sphingomonas	contaminant	no call			no	
+call	T1	full	BEG34 JGI MT	CaGg	resident	resident			yes	
+call	T1	full	BEG34 JGI MT	Pseudomonas	contaminant	no call			no	
+call	T1	full	BEG34 JGI MT	Stenotrophomonas	contaminant	no call			no	
+call	T1	full	Lotus plant-only roots	Brevibacillus (route)	unresolved	no call			no	
+call	T1	full	Lotus plant-only roots	Cohnella (route)	unresolved	unresolved			yes	
+call	T1	full	Lotus plant-only roots	Streptococcus (route)	unresolved	unresolved			yes	
+level	T2	kept_in	SRR12881897	CGIF01 (route)	low	low	22.0	61.3	yes	
+level	T2	kept_in	SRR12881897	CaMg/MRE	present	present	489398.0	878120.8	yes	
+level	T2	kept_in	SRR12881897	Hepatoplasma (route)	low	absent	6.0	0.0	no	
+level	T2	kept_in	SRR12881897	Niallia (route)	low	low	9.0	15.8	yes	
+level	T2	kept_in	SRR12881898	CGIF01 (route)	low	low	15.0	54.3	yes	
+level	T2	kept_in	SRR12881898	CaMg/MRE	present	present	503527.0	822502.1	yes	
+level	T2	kept_in	SRR12881899	CGIF01 (route)	low	low	15.0	52.1	yes	
+level	T2	kept_in	SRR12881899	CaMg/MRE	present	present	393098.0	804194.6	yes	
+level	T2	kept_in	SRR12881900	0-14-0-20-44-26 (route)	absent	low	3.0	42.8	no	
+level	T2	kept_in	SRR12881900	CaMg/MRE	present	present	972422.0	2469058.6	yes	
+level	T2	kept_in	SRR12881901	0-14-0-20-44-26 (route)	low	low	7.0	27.3	yes	
+level	T2	kept_in	SRR12881901	CaMg/MRE	present	present	972034.0	1525485.9	yes	
+level	T2	kept_in	SRR12881902	CaMg/MRE	present	present	681857.0	996607.2	yes	
+level	T2	kept_in	SRR12881903	0-14-0-20-44-26 (route)	absent	low	5.0	25.1	no	
+level	T2	kept_in	SRR12881903	CaMg/MRE	present	present	1708551.0	2614302.4	yes	
+level	T2	kept_in	SRR6039993	Bacillus (route)	low	absent	8.0	21.5	no	
+level	T2	kept_in	SRR6039993	CGIF01 (route)	low	absent	50.0	0.0	no	
+level	T2	kept_in	SRR6039993	CaMg/MRE	present	present	3413545.0	3429246.8	yes	
+level	T2	kept_in	SRR6039993	Hepatoplasma (route)	low	present	19.0	472.4	no	
+level	T2	kept_in	SRR6039993	Sphingopyxis (route)	low	absent	10.0	0.0	no	
+level	T2	kept_in	SRR6039993	novel (SingleM)	present	absent	87.0	19.8	no	
+level	T2	kept_in	SRR6039994	Aliineobacillus (route)	low	absent	13.0	0.0	no	
+level	T2	kept_in	SRR6039994	Aquipseudomonas (route)	present	low	78.0	170.3	no	
+level	T2	kept_in	SRR6039994	CAVPHZ01 (route)	low	none	24.0		no	
+level	T2	kept_in	SRR6039994	CGIF01 (route)	present	absent	235.0	0.0	no	
+level	T2	kept_in	SRR6039994	CaMg/MRE	present	present	1853553.0	1188461.5	yes	
+level	T2	kept_in	SRR6039994	Hepatoplasma (route)	present	present	127.0	792.9	yes	
+level	T2	kept_in	SRR6039994	Microbacterium (route)	low	absent	6.0	3.5	no	
+level	T2	kept_in	SRR6039994	Phytoplasma (route)	low	absent	9.0	0.3	no	
+level	T2	kept_in	SRR6039994	Pseudomonas (route)	low	absent	15.0	3.5	no	
+level	T2	kept_in	SRR6039994	novel (SSU)	low	absent	19.0	0.0	no	
+level	T2	kept_in	SRR6039994	novel (SingleM)	present	low	118.0	25.2	no	
+level	T2	kept_in	SRR6039995	Aliineobacillus (route)	low	absent	19.0	9.3	no	
+level	T2	kept_in	SRR6039995	Allobosea (route)	low	low	32.0	129.2	yes	
+level	T2	kept_in	SRR6039995	Aquipseudomonas (route)	present	low	331.0	302.5	no	
+level	T2	kept_in	SRR6039995	BJHL01 (route)	low	low	9.0	95.1	yes	
+level	T2	kept_in	SRR6039995	Bradyrhizobium (route)	low	absent	7.0	13.6	no	
+level	T2	kept_in	SRR6039995	Brevundimonas (route)	low	absent	8.0	26.4	no	
+level	T2	kept_in	SRR6039995	CALRGL01 (route)	low	none	6.0		no	
+level	T2	kept_in	SRR6039995	CAVPHZ01 (route)	low	none	51.0		no	
+level	T2	kept_in	SRR6039995	CGIF01 (route)	present	absent	1344.0	0.0	no	
+level	T2	kept_in	SRR6039995	CaMg/MRE	present	present	3132450.0	1107040.0	yes	
+level	T2	kept_in	SRR6039995	Devosia (route)	low	absent	6.0	2.6	no	
+level	T2	kept_in	SRR6039995	Ferruginibacter (route)	low	absent	6.0	22.9	no	
+level	T2	kept_in	SRR6039995	Flavihumibacter (route)	low	absent	6.0	10.0	no	
+level	T2	kept_in	SRR6039995	G963455285 (route)	low	none	7.0		no	
+level	T2	kept_in	SRR6039995	Hepatoplasma (route)	present	present	323.0	1450.2	yes	
+level	T2	kept_in	SRR6039995	Lautropia (route)	low	absent	9.0	20.8	no	
+level	T2	kept_in	SRR6039995	Lentzea (route)	low	low	46.0	243.9	yes	
+level	T2	kept_in	SRR6039995	Mesorhizobium (route)	low	absent	6.0	4.5	no	
+level	T2	kept_in	SRR6039995	Microbacterium (route)	present	low	54.0	131.7	no	
+level	T2	kept_in	SRR6039995	Microcoleus (route)	low	none	9.0		no	
+level	T2	kept_in	SRR6039995	Microcoleus-Tychonema (route)	none	low		64.0	no	
+level	T2	kept_in	SRR6039995	Nocardioides (route)	low	low	21.0	46.0	yes	
+level	T2	kept_in	SRR6039995	Nostoc (route)	low	low	27.0	213.3	yes	
+level	T2	kept_in	SRR6039995	Paenibacillus (route)	low	low	26.0	102.2	yes	
+level	T2	kept_in	SRR6039995	Pelosinus (route)	low	low	24.0	84.8	yes	
+level	T2	kept_in	SRR6039995	Phytoplasma (route)	present	absent	71.0	0.9	no	
+level	T2	kept_in	SRR6039995	Pseudomonas (route)	present	absent	93.0	17.8	no	
+level	T2	kept_in	SRR6039995	Pseudoxanthomonas (route)	low	low	13.0	71.8	yes	
+level	T2	kept_in	SRR6039995	Roseateles (route)	low	low	12.0	45.7	yes	
+level	T2	kept_in	SRR6039995	Sandaracinobacteroides (route)	present	low	68.0	249.7	no	
+level	T2	kept_in	SRR6039995	Sphingomonas (route)	low	low	18.0	76.7	yes	
+level	T2	kept_in	SRR6039995	Sphingopyxis (route)	low	low	45.0	177.9	yes	
+level	T2	kept_in	SRR6039995	Sphingorhabdus (route)	low	low	28.0	171.3	yes	
+level	T2	kept_in	SRR6039995	Streptomyces (route)	low	low	23.0	50.1	yes	
+level	T2	kept_in	SRR6039995	Treponema (route)	low	none	11.0		no	
+level	T2	kept_in	SRR6039995	UBA2336 (route)	low	absent	6.0	24.0	no	
+level	T2	kept_in	SRR6039995	UBA7672 (route)	low	absent	9.0	28.7	no	
+level	T2	kept_in	SRR6039995	Vitreimonas (route)	low	low	15.0	60.9	yes	
+level	T2	kept_in	SRR6039995	novel (SSU)	present	absent	90.0	8.0	no	
+level	T2	kept_in	SRR6039995	novel (SingleM)	present	present	486.0	817.7	yes	
+level	T2	kept_in	SRR6039996	CaMg/MRE	present	present	2995463.0	8586254.8	yes	
+level	T2	kept_in	SRR6039996	Hepatoplasma (route)	absent	present	1.0	757.4	no	
+level	T2	kept_in	SRR6039996	Hydrogenophaga (route)	low	absent	6.0	12.6	no	
+level	T2	kept_in	SRR6039996	Lentzea (route)	low	absent	8.0	30.1	no	
+level	T2	kept_in	SRR6039996	Microbacterium (route)	low	absent	10.0	14.7	no	
+level	T2	kept_in	SRR6039996	Nocardioides (route)	low	low	23.0	61.2	yes	
+level	T2	kept_in	SRR6039996	Pelomonas (route)	low	low	13.0	90.8	yes	
+level	T2	kept_in	SRR6039996	novel (SingleM)	present	low	105.0	299.2	no	
+level	T2	kept_in	SRR6039997	Aliineobacillus (route)	low	absent	13.0	0.0	no	
+level	T2	kept_in	SRR6039997	Allobosea (route)	low	absent	7.0	9.6	no	
+level	T2	kept_in	SRR6039997	Aquipseudomonas (route)	present	low	79.0	155.3	no	
+level	T2	kept_in	SRR6039997	CAVPHZ01 (route)	low	none	19.0		no	
+level	T2	kept_in	SRR6039997	CGIF01 (route)	present	absent	232.0	0.0	no	
+level	T2	kept_in	SRR6039997	CaMg/MRE	present	present	2182017.0	1218922.5	yes	
+level	T2	kept_in	SRR6039997	Hepatoplasma (route)	present	present	123.0	826.2	yes	
+level	T2	kept_in	SRR6039997	Microbacterium (route)	low	absent	8.0	12.2	no	
+level	T2	kept_in	SRR6039997	Phytoplasma (route)	low	absent	8.0	0.4	no	
+level	T2	kept_in	SRR6039997	Pseudomonas (route)	low	absent	8.0	1.5	no	
+level	T2	kept_in	SRR6039997	novel (SSU)	low	absent	11.0	0.0	no	
+level	T2	kept_in	SRR6039997	novel (SingleM)	present	low	114.0	43.1	no	
+level	T2	kept_in	SRR6039998	Aliineobacillus (route)	low	absent	6.0	0.0	no	
+level	T2	kept_in	SRR6039998	Aquipseudomonas (route)	present	present	101.0	158.2	yes	
+level	T2	kept_in	SRR6039998	CAVPHZ01 (route)	low	none	16.0		no	
+level	T2	kept_in	SRR6039998	CGIF01 (route)	present	absent	258.0	0.0	no	
+level	T2	kept_in	SRR6039998	CaMg/MRE	present	present	2591996.0	1237917.1	yes	
+level	T2	kept_in	SRR6039998	Hepatoplasma (route)	present	present	131.0	859.5	yes	
+level	T2	kept_in	SRR6039998	Microbacterium (route)	low	absent	12.0	4.9	no	
+level	T2	kept_in	SRR6039998	Phytoplasma (route)	low	absent	11.0	0.7	no	
+level	T2	kept_in	SRR6039998	Pseudomonas (route)	low	absent	15.0	2.7	no	
+level	T2	kept_in	SRR6039998	Sphingomonas (route)	low	absent	9.0	4.3	no	
+level	T2	kept_in	SRR6039998	novel (SSU)	low	absent	11.0	0.0	no	
+level	T2	kept_in	SRR6039998	novel (SingleM)	present	low	128.0	32.6	no	
+call	T2	kept_in	D. epigaea S1	Aliineobacillus (route)	unresolved	absent			no	
+call	T2	kept_in	D. epigaea S1	Allobosea (route)	unresolved	unresolved			yes	
+call	T2	kept_in	D. epigaea S1	Aquipseudomonas (route)	unresolved	unresolved			yes	
+call	T2	kept_in	D. epigaea S1	BJHL01 (route)	unresolved	unresolved			yes	
+call	T2	kept_in	D. epigaea S1	Bacillus (route)	unresolved	absent			no	
+call	T2	kept_in	D. epigaea S1	Bradyrhizobium (route)	contaminant	absent			no	
+call	T2	kept_in	D. epigaea S1	Brevundimonas (route)	unresolved	absent			no	
+call	T2	kept_in	D. epigaea S1	CALRGL01 (route)	unresolved	none			no	
+call	T2	kept_in	D. epigaea S1	CAVPHZ01 (route)	unresolved	none			no	
+call	T2	kept_in	D. epigaea S1	CGIF01 (route)	unresolved	absent			no	
+call	T2	kept_in	D. epigaea S1	CaMg/MRE	resident	resident			yes	
+call	T2	kept_in	D. epigaea S1	Devosia (route)	unresolved	absent			no	
+call	T2	kept_in	D. epigaea S1	Ferruginibacter (route)	unresolved	absent			no	
+call	T2	kept_in	D. epigaea S1	Flavihumibacter (route)	unresolved	absent			no	
+call	T2	kept_in	D. epigaea S1	G963455285 (route)	unresolved	none			no	
+call	T2	kept_in	D. epigaea S1	Hepatoplasma (route)	unresolved	unresolved			yes	
+call	T2	kept_in	D. epigaea S1	Hydrogenophaga (route)	unresolved	absent			no	
+call	T2	kept_in	D. epigaea S1	Lautropia (route)	unresolved	absent			no	
+call	T2	kept_in	D. epigaea S1	Lentzea (route)	unresolved	unresolved			yes	
+call	T2	kept_in	D. epigaea S1	Mesorhizobium (route)	unresolved	absent			no	
+call	T2	kept_in	D. epigaea S1	Microbacterium (route)	unresolved	unresolved			yes	
+call	T2	kept_in	D. epigaea S1	Microcoleus (route)	unresolved	none			no	
+call	T2	kept_in	D. epigaea S1	Microcoleus-Tychonema (route)	none	unresolved			no	
+call	T2	kept_in	D. epigaea S1	Nocardioides (route)	unresolved	unresolved			yes	
+call	T2	kept_in	D. epigaea S1	Nostoc (route)	unresolved	unresolved			yes	
+call	T2	kept_in	D. epigaea S1	Paenibacillus (route)	unresolved	unresolved			yes	
+call	T2	kept_in	D. epigaea S1	Pelomonas (route)	unresolved	unresolved			yes	
+call	T2	kept_in	D. epigaea S1	Pelosinus (route)	unresolved	unresolved			yes	
+call	T2	kept_in	D. epigaea S1	Phytoplasma (route)	unresolved	absent			no	
+call	T2	kept_in	D. epigaea S1	Pseudomonas (route)	contaminant	absent			no	
+call	T2	kept_in	D. epigaea S1	Pseudoxanthomonas (route)	unresolved	unresolved			yes	
+call	T2	kept_in	D. epigaea S1	Roseateles (route)	unresolved	unresolved			yes	
+call	T2	kept_in	D. epigaea S1	Sandaracinobacteroides (route)	unresolved	unresolved			yes	
+call	T2	kept_in	D. epigaea S1	Sphingomonas (route)	contaminant	contaminant			yes	
+call	T2	kept_in	D. epigaea S1	Sphingopyxis (route)	unresolved	unresolved			yes	
+call	T2	kept_in	D. epigaea S1	Sphingorhabdus (route)	unresolved	unresolved			yes	
+call	T2	kept_in	D. epigaea S1	Streptomyces (route)	unresolved	unresolved			yes	
+call	T2	kept_in	D. epigaea S1	Treponema (route)	unresolved	none			no	
+call	T2	kept_in	D. epigaea S1	UBA2336 (route)	unresolved	absent			no	
+call	T2	kept_in	D. epigaea S1	UBA7672 (route)	unresolved	absent			no	
+call	T2	kept_in	D. epigaea S1	Vitreimonas (route)	unresolved	unresolved			yes	
+call	T2	kept_in	D. epigaea S1	novel (SSU)	unresolved	absent			no	
+call	T2	kept_in	D. epigaea S1	novel (SingleM)	unresolved	unresolved			yes	
+call	T2	kept_in	R. irregularis A2	0-14-0-20-44-26 (route)	unresolved	unresolved			yes	
+call	T2	kept_in	R. irregularis A2	CaMg/MRE	resident	resident			yes	
+call	T2	kept_in	Rhizophagus sp. LPA8	CGIF01 (route)	unresolved	unresolved			yes	
+call	T2	kept_in	Rhizophagus sp. LPA8	CaMg/MRE	resident	resident			yes	
+call	T2	kept_in	Rhizophagus sp. LPA8	Hepatoplasma (route)	unresolved	absent			no	
+call	T2	kept_in	Rhizophagus sp. LPA8	Niallia (route)	unresolved	unresolved			yes	
+level	T2	held_out	SRR12881897	Alloprevotella (route)	low	low	12.0	57.8	yes	
+level	T2	held_out	SRR12881897	CAJQGY01 (route)	absent	low	2.0	12.1	no	
+level	T2	held_out	SRR12881897	CAYSOG01 (route)	low	absent	6.0	0.0	no	
+level	T2	held_out	SRR12881897	CAZDFJ01 (route)	none	low		28.5	no	
+level	T2	held_out	SRR12881897	CGIF01 (route)	present	present	305.0	321.1	yes	
+level	T2	held_out	SRR12881897	Calescibacterium (route)	absent	low	0.0	57.4	no	
+level	T2	held_out	SRR12881897	Chloroherpeton (route)	low	absent	19.0	0.0	no	
+level	T2	held_out	SRR12881897	DATEUG01 (route)	absent	low	0.0	13.4	no	
+level	T2	held_out	SRR12881897	DYFA01 (route)	low	none	21.0		no	
+level	T2	held_out	SRR12881897	G963455285 (route)	low	none	7.0		no	
+level	T2	held_out	SRR12881897	GCA-2728135 (route)	absent	low	1.0	11.2	no	
+level	T2	held_out	SRR12881897	JAAYQA01 (route)	low	none	6.0		no	
+level	T2	held_out	SRR12881897	JABXJZ01 (route)	none	low		68.1	no	
+level	T2	held_out	SRR12881897	JAGGZP01 (route)	low	absent	13.0	0.0	no	
+level	T2	held_out	SRR12881897	JAHRAO01 (route)	absent	low	0.0	45.8	no	
+level	T2	held_out	SRR12881897	Litorimonas (route)	low	none	13.0		no	
+level	T2	held_out	SRR12881897	Niallia (route)	low	low	9.0	15.8	yes	
+level	T2	held_out	SRR12881897	Raineya (route)	low	none	26.0		no	
+level	T2	held_out	SRR12881897	SIG200 (route)	none	low		11.9	no	
+level	T2	held_out	SRR12881897	TMED8 (route)	low	low	23.0	56.7	yes	
+level	T2	held_out	SRR12881897	WRMH01 (route)	absent	low	0.0	64.9	no	
+level	T2	held_out	SRR12881897	novel (SSU)	low	absent	10.0	0.0	no	
+level	T2	held_out	SRR12881897	novel (SingleM)	present	present	234.0	116.5	yes	
+level	T2	held_out	SRR12881898	Alloprevotella (route)	absent	low	1.0	47.9	no	
+level	T2	held_out	SRR12881898	CAJQGY01 (route)	absent	low	3.0	9.9	no	
+level	T2	held_out	SRR12881898	CAZDFJ01 (route)	none	low		30.7	no	
+level	T2	held_out	SRR12881898	CGIF01 (route)	present	present	227.0	268.8	yes	
+level	T2	held_out	SRR12881898	Calescibacterium (route)	low	absent	19.0	0.0	no	
+level	T2	held_out	SRR12881898	Chloroherpeton (route)	low	low	14.0	56.1	yes	
+level	T2	held_out	SRR12881898	DATEUG01 (route)	absent	low	0.0	13.3	no	
+level	T2	held_out	SRR12881898	DYFA01 (route)	low	none	19.0		no	
+level	T2	held_out	SRR12881898	DYLA01 (route)	absent	low	1.0	64.2	no	
+level	T2	held_out	SRR12881898	G963455285 (route)	low	none	6.0		no	
+level	T2	held_out	SRR12881898	JABAAI01 (route)	low	none	7.0		no	
+level	T2	held_out	SRR12881898	JAGGZP01 (route)	low	low	14.0	57.5	yes	
+level	T2	held_out	SRR12881898	JAHDFB01 (route)	none	low		55.3	no	
+level	T2	held_out	SRR12881898	JALHVH01 (route)	absent	low	3.0	11.2	no	
+level	T2	held_out	SRR12881898	JBBILO01 (route)	absent	low	0.0	12.1	no	
+level	T2	held_out	SRR12881898	JBBTUQ01 (route)	low	low	9.0	58.7	yes	
+level	T2	held_out	SRR12881898	RUG11867 (route)	low	low	9.0	55.8	yes	
+level	T2	held_out	SRR12881898	Raineya (route)	low	none	10.0		no	
+level	T2	held_out	SRR12881898	TMED8 (route)	low	absent	18.0	0.0	no	
+level	T2	held_out	SRR12881898	UMGS2070 (route)	none	low		12.7	no	
+level	T2	held_out	SRR12881898	novel (SingleM)	present	low	248.0	40.3	no	
+level	T2	held_out	SRR12881899	CAWUKT01 (route)	none	low		39.1	no	
+level	T2	held_out	SRR12881899	CAYXNZ01 (route)	absent	low	0.0	64.6	no	
+level	T2	held_out	SRR12881899	CAZDFJ01 (route)	none	low		22.8	no	
+level	T2	held_out	SRR12881899	CGIF01 (route)	present	present	218.0	346.3	yes	
+level	T2	held_out	SRR12881899	Chloroherpeton (route)	low	absent	8.0	0.0	no	
+level	T2	held_out	SRR12881899	DATEUG01 (route)	absent	low	0.0	12.6	no	
+level	T2	held_out	SRR12881899	DYFA01 (route)	low	none	8.0		no	
+level	T2	held_out	SRR12881899	JAGGZP01 (route)	low	low	8.0	55.6	yes	
+level	T2	held_out	SRR12881899	JAHISY01 (route)	absent	low	0.0	57.9	no	
+level	T2	held_out	SRR12881899	JAJYKS01 (route)	absent	low	0.0	58.2	no	
+level	T2	held_out	SRR12881899	JAQVET01 (route)	absent	low	3.0	64.2	no	
+level	T2	held_out	SRR12881899	JBBTUQ01 (route)	low	absent	7.0	0.0	no	
+level	T2	held_out	SRR12881899	JBFFZF01 (route)	absent	low	0.0	63.0	no	
+level	T2	held_out	SRR12881899	RUG11867 (route)	low	absent	10.0	0.0	no	
+level	T2	held_out	SRR12881899	Raineya (route)	low	none	7.0		no	
+level	T2	held_out	SRR12881899	SIG200 (route)	none	low		11.1	no	
+level	T2	held_out	SRR12881899	TMED8 (route)	low	low	20.0	44.9	yes	
+level	T2	held_out	SRR12881899	UBA729 (route)	none	low		60.7	no	
+level	T2	held_out	SRR12881899	novel (SSU)	low	absent	7.0	0.0	no	
+level	T2	held_out	SRR12881899	novel (SingleM)	present	present	219.0	204.4	yes	
+level	T2	held_out	SRR12881900	0-14-0-20-44-26 (route)	absent	low	3.0	42.8	no	
+level	T2	held_out	SRR12881900	CAYLNH01 (route)	low	absent	24.0	0.0	no	
+level	T2	held_out	SRR12881900	CAYNKT01 (route)	low	none	29.0		no	
+level	T2	held_out	SRR12881900	CAYSOG01 (route)	absent	present	1.0	273.1	no	
+level	T2	held_out	SRR12881900	CGIF01 (route)	present	present	544.0	1478.1	yes	
+level	T2	held_out	SRR12881900	Fuerstiella (route)	low	absent	9.0	0.0	no	
+level	T2	held_out	SRR12881900	GCA-2728135 (route)	low	absent	51.0	0.0	no	
+level	T2	held_out	SRR12881900	JALHVH01 (route)	low	absent	23.0	0.0	no	
+level	T2	held_out	SRR12881900	JAPPQH01 (route)	low	none	45.0		no	
+level	T2	held_out	SRR12881900	UMGS1611 (route)	low	none	46.0		no	
+level	T2	held_out	SRR12881900	novel (SSU)	low	absent	20.0	0.0	no	
+level	T2	held_out	SRR12881900	novel (SingleM)	present	present	631.0	944.4	yes	
+level	T2	held_out	SRR12881901	0-14-0-20-44-26 (route)	low	low	7.0	27.3	yes	
+level	T2	held_out	SRR12881901	CAYLNH01 (route)	low	absent	34.0	0.0	no	
+level	T2	held_out	SRR12881901	CAYSOG01 (route)	absent	present	0.0	190.6	no	
+level	T2	held_out	SRR12881901	CAZMQW01 (route)	absent	present	0.0	102.7	no	
+level	T2	held_out	SRR12881901	CGIF01 (route)	present	present	462.0	681.9	yes	
+level	T2	held_out	SRR12881901	Fuerstiella (route)	low	absent	10.0	0.0	no	
+level	T2	held_out	SRR12881901	G963677705 (route)	absent	present	0.0	193.1	no	
+level	T2	held_out	SRR12881901	GCA-2728135 (route)	low	absent	38.0	0.0	no	
+level	T2	held_out	SRR12881901	JALHVH01 (route)	low	absent	21.0	0.0	no	
+level	T2	held_out	SRR12881901	JAPPQH01 (route)	low	none	20.0		no	
+level	T2	held_out	SRR12881901	JBBILO01 (route)	absent	present	0.0	163.3	no	
+level	T2	held_out	SRR12881901	Ozemobacter (route)	absent	present	0.0	186.0	no	
+level	T2	held_out	SRR12881901	Phytoplasma (route)	low	present	24.0	97.7	no	
+level	T2	held_out	SRR12881901	RUG11867 (route)	absent	present	1.0	125.4	no	
+level	T2	held_out	SRR12881901	Telluria (route)	low	absent	8.0	0.0	no	
+level	T2	held_out	SRR12881901	UMGS1611 (route)	low	none	37.0		no	
+level	T2	held_out	SRR12881901	novel (SSU)	low	absent	19.0	0.0	no	
+level	T2	held_out	SRR12881901	novel (SingleM)	present	present	682.0	485.3	yes	
+level	T2	held_out	SRR12881902	2-12-FULL-37-7b (route)	absent	present	1.0	119.1	no	
+level	T2	held_out	SRR12881902	BPHB01 (route)	absent	present	0.0	100.0	no	
+level	T2	held_out	SRR12881902	CAYLNH01 (route)	low	absent	11.0	0.0	no	
+level	T2	held_out	SRR12881902	CGIF01 (route)	present	present	294.0	780.3	yes	
+level	T2	held_out	SRR12881902	GCA-2728135 (route)	low	present	36.0	110.1	no	
+level	T2	held_out	SRR12881902	JALHVH01 (route)	low	absent	15.0	0.0	no	
+level	T2	held_out	SRR12881902	JAPPQH01 (route)	low	none	24.0		no	
+level	T2	held_out	SRR12881902	Phytoplasma (route)	low	present	18.0	114.4	no	
+level	T2	held_out	SRR12881902	RUG11867 (route)	absent	present	2.0	90.2	no	
+level	T2	held_out	SRR12881902	UMGS1611 (route)	low	none	45.0		no	
+level	T2	held_out	SRR12881902	novel (SSU)	low	absent	10.0	0.0	no	
+level	T2	held_out	SRR12881902	novel (SingleM)	present	present	468.0	92.5	yes	
+level	T2	held_out	SRR12881903	0-14-0-20-44-26 (route)	absent	low	5.0	25.1	no	
+level	T2	held_out	SRR12881903	CGIF01 (route)	present	present	868.0	590.4	yes	
+level	T2	held_out	SRR12881903	Fuerstiella (route)	low	absent	15.0	0.0	no	
+level	T2	held_out	SRR12881903	GCA-2728135 (route)	present	absent	111.0	0.0	no	
+level	T2	held_out	SRR12881903	JALHVH01 (route)	low	absent	49.0	0.0	no	
+level	T2	held_out	SRR12881903	JAPPQH01 (route)	present	none	108.0		no	
+level	T2	held_out	SRR12881903	RUG11867 (route)	present	low	59.0	77.9	no	
+level	T2	held_out	SRR12881903	Telluria (route)	low	absent	21.0	0.0	no	
+level	T2	held_out	SRR12881903	UMGS1611 (route)	present	none	61.0		no	
+level	T2	held_out	SRR12881903	novel (SSU)	low	present	23.0	135.5	no	
+level	T2	held_out	SRR12881903	novel (SingleM)	present	present	1128.0	384.8	yes	
+level	T2	held_out	SRR6039993	AG-414-E02 (route)	present	none	154.0		no	
+level	T2	held_out	SRR6039993	BNWE01 (route)	present	none	53.0		no	
+level	T2	held_out	SRR6039993	Bacillus (route)	low	absent	8.0	21.5	no	
+level	T2	held_out	SRR6039993	CAG-269 (route)	low	none	25.0		no	
+level	T2	held_out	SRR6039993	CAILQE01 (route)	low	none	24.0		no	
+level	T2	held_out	SRR6039993	CAJAUT01 (route)	low	none	18.0		no	
+level	T2	held_out	SRR6039993	CAVPHZ01 (route)	low	none	39.0		no	
+level	T2	held_out	SRR6039993	CAYICL01 (route)	low	absent	40.0	0.0	no	
+level	T2	held_out	SRR6039993	CAYUIG01 (route)	present	none	168.0		no	
+level	T2	held_out	SRR6039993	CAZJYT01 (route)	low	none	11.0		no	
+level	T2	held_out	SRR6039993	CGIF01 (route)	present	absent	1635.0	0.0	no	
+level	T2	held_out	SRR6039993	CSSED10-83 (route)	low	none	49.0		no	
+level	T2	held_out	SRR6039993	Caccovivens (route)	low	none	7.0		no	
+level	T2	held_out	SRR6039993	DAOOPL01 (route)	low	none	10.0		no	
+level	T2	held_out	SRR6039993	Faecalibacterium (route)	low	absent	6.0	0.0	no	
+level	T2	held_out	SRR6039993	G963455285 (route)	low	none	52.0		no	
+level	T2	held_out	SRR6039993	GWA2-46-9 (route)	low	none	18.0		no	
+level	T2	held_out	SRR6039993	Hepatoplasma (route)	low	none	23.0		no	
+level	T2	held_out	SRR6039993	Hominicoprocola (route)	low	none	22.0		no	
+level	T2	held_out	SRR6039993	JAAYGG01 (route)	low	none	11.0		no	
+level	T2	held_out	SRR6039993	JAHJSO01 (route)	present	none	119.0		no	
+level	T2	held_out	SRR6039993	JAJQAP01 (route)	present	none	317.0		no	
+level	T2	held_out	SRR6039993	JAKPCP01 (route)	low	none	41.0		no	
+level	T2	held_out	SRR6039993	JAOADS01 (route)	low	none	24.0		no	
+level	T2	held_out	SRR6039993	JAYUTB01 (route)	low	none	26.0		no	
+level	T2	held_out	SRR6039993	JBBINE01 (route)	present	none	130.0		no	
+level	T2	held_out	SRR6039993	Leucobacter (route)	low	absent	6.0	0.0	no	
+level	T2	held_out	SRR6039993	MWDF01 (route)	low	none	15.0		no	
+level	T2	held_out	SRR6039993	MWH-TA3 (route)	low	none	9.0		no	
+level	T2	held_out	SRR6039993	MarineAlpha5-Bin12 (route)	low	none	11.0		no	
+level	T2	held_out	SRR6039993	Nemesobacter (route)	present	absent	81.0	0.0	no	
+level	T2	held_out	SRR6039993	Paracoccus (route)	low	absent	43.0	33.6	no	
+level	T2	held_out	SRR6039993	Phytoplasma (route)	present	absent	157.0	0.0	no	
+level	T2	held_out	SRR6039993	Priestia (route)	present	absent	87.0	1.3	no	
+level	T2	held_out	SRR6039993	RUG11872 (route)	low	none	36.0		no	
+level	T2	held_out	SRR6039993	Sphingopyxis (route)	low	absent	10.0	0.0	no	
+level	T2	held_out	SRR6039993	Spiroplasma (route)	low	none	17.0		no	
+level	T2	held_out	SRR6039993	UBA929 (route)	low	none	8.0		no	
+level	T2	held_out	SRR6039993	novel (SSU)	present	absent	57.0	0.0	no	
+level	T2	held_out	SRR6039993	novel (SingleM)	present	absent	1140.0	19.8	no	
+level	T2	held_out	SRR6039994	AG-414-E02 (route)	low	none	7.0		no	
+level	T2	held_out	SRR6039994	Acinetobacter (route)	low	absent	20.0	2.3	no	
+level	T2	held_out	SRR6039994	Aliineobacillus (route)	low	absent	23.0	0.0	no	
+level	T2	held_out	SRR6039994	Aquipseudomonas (route)	present	low	78.0	170.3	no	
+level	T2	held_out	SRR6039994	BNWE01 (route)	low	none	11.0		no	
+level	T2	held_out	SRR6039994	Bodonicaedibacter (route)	low	absent	21.0	0.0	no	
+level	T2	held_out	SRR6039994	CAVPHZ01 (route)	present	none	342.0		no	
+level	T2	held_out	SRR6039994	CAYICL01 (route)	low	absent	8.0	0.0	no	
+level	T2	held_out	SRR6039994	CAYXMN01 (route)	low	none	7.0		no	
+level	T2	held_out	SRR6039994	CGIF01 (route)	present	absent	5995.0	0.0	no	
+level	T2	held_out	SRR6039994	DUQW01 (route)	low	none	7.0		no	
+level	T2	held_out	SRR6039994	JAAEQD01 (route)	present	none	103.0		no	
+level	T2	held_out	SRR6039994	JAGGUH01 (route)	low	none	6.0		no	
+level	T2	held_out	SRR6039994	JBBINE01 (route)	low	none	7.0		no	
+level	T2	held_out	SRR6039994	MWH-TA3 (route)	low	none	7.0		no	
+level	T2	held_out	SRR6039994	Microbacterium (route)	low	absent	6.0	3.5	no	
+level	T2	held_out	SRR6039994	Oceaniglobus (route)	low	absent	12.0	5.2	no	
+level	T2	held_out	SRR6039994	Paracoccus (route)	present	absent	56.0	3.3	no	
+level	T2	held_out	SRR6039994	Pelagibacter (route)	low	none	10.0		no	
+level	T2	held_out	SRR6039994	Phytoplasma (route)	present	absent	256.0	0.0	no	
+level	T2	held_out	SRR6039994	Pir4 lineage (route)	low	low	7.0	21.9	yes	
+level	T2	held_out	SRR6039994	Priestia (route)	present	absent	552.0	0.8	no	
+level	T2	held_out	SRR6039994	Pseudomonas (route)	low	absent	15.0	3.5	no	
+level	T2	held_out	SRR6039994	S016-54 (route)	low	none	15.0		no	
+level	T2	held_out	SRR6039994	Telluria (route)	low	absent	10.0	1.4	no	
+level	T2	held_out	SRR6039994	novel (SSU)	present	absent	1373.0	0.0	no	
+level	T2	held_out	SRR6039994	novel (SingleM)	present	low	2432.0	25.2	no	
+level	T2	held_out	SRR6039995	AG-414-E02 (route)	low	none	24.0		no	
+level	T2	held_out	SRR6039995	Acidithrix (route)	low	none	22.0		no	
+level	T2	held_out	SRR6039995	Actinomarina (route)	low	none	7.0		no	
+level	T2	held_out	SRR6039995	Aliineobacillus (route)	low	absent	48.0	9.3	no	
+level	T2	held_out	SRR6039995	Allobosea (route)	low	low	32.0	129.2	yes	
+level	T2	held_out	SRR6039995	Aquipseudomonas (route)	present	low	331.0	302.5	no	
+level	T2	held_out	SRR6039995	BJHL01 (route)	low	low	9.0	95.1	yes	
+level	T2	held_out	SRR6039995	Bodonicaedibacter (route)	low	absent	46.0	0.0	no	
+level	T2	held_out	SRR6039995	Bradyrhizobium (route)	low	absent	7.0	13.6	no	
+level	T2	held_out	SRR6039995	Brevundimonas (route)	low	absent	8.0	26.4	no	
+level	T2	held_out	SRR6039995	CAJMSU01 (route)	low	none	12.0		no	
+level	T2	held_out	SRR6039995	CALDUY01 (route)	low	none	31.0		no	
+level	T2	held_out	SRR6039995	CALRGL01 (route)	present	none	57.0		no	
+level	T2	held_out	SRR6039995	CAMSXY01 (route)	low	none	12.0		no	
+level	T2	held_out	SRR6039995	CAVPHZ01 (route)	present	none	710.0		no	
+level	T2	held_out	SRR6039995	CAYFQP01 (route)	low	none	16.0		no	
+level	T2	held_out	SRR6039995	CAYQVA01 (route)	low	none	14.0		no	
+level	T2	held_out	SRR6039995	CAZBAY01 (route)	low	none	11.0		no	
+level	T2	held_out	SRR6039995	CAZWUV01 (route)	low	none	8.0		no	
+level	T2	held_out	SRR6039995	CGIF01 (route)	present	absent	19444.0	0.0	no	
+level	T2	held_out	SRR6039995	DASYPQ01 (route)	low	none	6.0		no	
+level	T2	held_out	SRR6039995	DT-50 (route)	low	none	6.0		no	
+level	T2	held_out	SRR6039995	Devosia (route)	low	absent	6.0	2.6	no	
+level	T2	held_out	SRR6039995	Ferruginibacter (route)	low	absent	6.0	22.9	no	
+level	T2	held_out	SRR6039995	Flavihumibacter (route)	low	absent	6.0	10.0	no	
+level	T2	held_out	SRR6039995	G963455285 (route)	low	none	39.0		no	
+level	T2	held_out	SRR6039995	Hominicoprocola (route)	low	none	20.0		no	
+level	T2	held_out	SRR6039995	JAAEQD01 (route)	low	none	16.0		no	
+level	T2	held_out	SRR6039995	JACPCR01 (route)	low	none	11.0		no	
+level	T2	held_out	SRR6039995	JADLCM01 (route)	low	none	21.0		no	
+level	T2	held_out	SRR6039995	JAFGCJ01 (route)	low	none	7.0		no	
+level	T2	held_out	SRR6039995	JAGGUH01 (route)	low	none	52.0		no	
+level	T2	held_out	SRR6039995	JAHJRV01 (route)	low	none	11.0		no	
+level	T2	held_out	SRR6039995	JAMWDI01 (route)	low	none	8.0		no	
+level	T2	held_out	SRR6039995	JAQVSJ01 (route)	low	none	18.0		no	
+level	T2	held_out	SRR6039995	JAYUTB01 (route)	low	none	22.0		no	
+level	T2	held_out	SRR6039995	JBBINE01 (route)	low	none	8.0		no	
+level	T2	held_out	SRR6039995	Lautropia (route)	low	absent	9.0	20.8	no	
+level	T2	held_out	SRR6039995	Lentzea (route)	low	low	46.0	243.9	yes	
+level	T2	held_out	SRR6039995	Mesorhizobium (route)	low	absent	6.0	4.5	no	
+level	T2	held_out	SRR6039995	Microbacterium (route)	present	low	54.0	132.5	no	
+level	T2	held_out	SRR6039995	Microcoleus (route)	low	none	9.0		no	
+level	T2	held_out	SRR6039995	Microcoleus-Tychonema (route)	none	low		64.0	no	
+level	T2	held_out	SRR6039995	Nemesobacter (route)	low	absent	37.0	1.5	no	
+level	T2	held_out	SRR6039995	Nocardioides (route)	low	low	21.0	46.0	yes	
+level	T2	held_out	SRR6039995	Nostoc (route)	low	low	27.0	213.3	yes	
+level	T2	held_out	SRR6039995	Onthovivens (route)	low	none	40.0		no	
+level	T2	held_out	SRR6039995	PFEM01 (route)	low	none	11.0		no	
+level	T2	held_out	SRR6039995	Paenibacillus (route)	low	low	26.0	102.7	yes	
+level	T2	held_out	SRR6039995	Paracoccus (route)	present	absent	73.0	1.1	no	
+level	T2	held_out	SRR6039995	Pelagibacter (route)	low	none	28.0		no	
+level	T2	held_out	SRR6039995	Pelosinus (route)	low	low	24.0	84.8	yes	
+level	T2	held_out	SRR6039995	Phytoplasma (route)	present	absent	829.0	0.0	no	
+level	T2	held_out	SRR6039995	Priestia (route)	present	absent	373.0	2.9	no	
+level	T2	held_out	SRR6039995	Pseudomonas (route)	present	absent	93.0	17.8	no	
+level	T2	held_out	SRR6039995	Pseudoxanthomonas (route)	low	low	13.0	71.8	yes	
+level	T2	held_out	SRR6039995	RUG11198 (route)	low	none	16.0		no	
+level	T2	held_out	SRR6039995	Roseateles (route)	low	low	12.0	45.7	yes	
+level	T2	held_out	SRR6039995	SZUA-430 (route)	low	absent	10.0	1.4	no	
+level	T2	held_out	SRR6039995	Sandaracinobacteroides (route)	present	low	68.0	249.7	no	
+level	T2	held_out	SRR6039995	Sphingomonas (route)	low	low	18.0	76.7	yes	
+level	T2	held_out	SRR6039995	Sphingopyxis (route)	low	low	45.0	177.9	yes	
+level	T2	held_out	SRR6039995	Sphingorhabdus (route)	low	low	28.0	171.3	yes	
+level	T2	held_out	SRR6039995	Spiroplasma (route)	low	none	8.0		no	
+level	T2	held_out	SRR6039995	Streptomyces (route)	low	low	23.0	50.1	yes	
+level	T2	held_out	SRR6039995	Thermotoga (route)	low	none	16.0		no	
+level	T2	held_out	SRR6039995	Treponema (route)	present	absent	100.0	0.0	no	
+level	T2	held_out	SRR6039995	UBA2336 (route)	low	absent	6.0	24.0	no	
+level	T2	held_out	SRR6039995	UBA7672 (route)	low	absent	9.0	28.7	no	
+level	T2	held_out	SRR6039995	UM-FILTER-50-9 (route)	low	none	12.0		no	
+level	T2	held_out	SRR6039995	Ureaplasma (route)	low	none	11.0		no	
+level	T2	held_out	SRR6039995	Vitreimonas (route)	low	low	15.0	60.9	yes	
+level	T2	held_out	SRR6039995	WFZT01 (route)	low	none	26.0		no	
+level	T2	held_out	SRR6039995	XYB2-FULL-45-11 (route)	low	none	10.0		no	
+level	T2	held_out	SRR6039995	novel (SSU)	present	absent	2734.0	8.0	no	
+level	T2	held_out	SRR6039995	novel (SingleM)	present	present	3789.0	817.7	yes	
+level	T2	held_out	SRR6039996	02-FULL-45-10c (route)	absent	low	1.0	103.6	no	
+level	T2	held_out	SRR6039996	AG-414-E02 (route)	present	none	150.0		no	
+level	T2	held_out	SRR6039996	Alistipes (route)	low	absent	6.0	0.0	no	
+level	T2	held_out	SRR6039996	BNWE01 (route)	low	none	18.0		no	
+level	T2	held_out	SRR6039996	Bodonicaedibacter (route)	absent	low	0.0	245.9	no	
+level	T2	held_out	SRR6039996	CAG-269 (route)	low	none	26.0		no	
+level	T2	held_out	SRR6039996	CAILQE01 (route)	low	none	36.0		no	
+level	T2	held_out	SRR6039996	CAMUJQ01 (route)	low	none	51.0		no	
+level	T2	held_out	SRR6039996	CAYZIP01 (route)	low	none	6.0		no	
+level	T2	held_out	SRR6039996	CGIF01 (route)	present	present	1754.0	763.6	yes	
+level	T2	held_out	SRR6039996	DAOOPL01 (route)	low	none	14.0		no	
+level	T2	held_out	SRR6039996	HRBIN36 (route)	low	none	15.0		no	
+level	T2	held_out	SRR6039996	Hepatoplasma (route)	low	none	8.0		no	
+level	T2	held_out	SRR6039996	Hydrogenophaga (route)	low	absent	6.0	12.6	no	
+level	T2	held_out	SRR6039996	JAAYGG01 (route)	low	none	25.0		no	
+level	T2	held_out	SRR6039996	JAAYUH01 (route)	low	low	13.0	173.3	yes	
+level	T2	held_out	SRR6039996	JAHJSO01 (route)	present	none	150.0		no	
+level	T2	held_out	SRR6039996	JAJQAP01 (route)	present	none	230.0		no	
+level	T2	held_out	SRR6039996	JALWZV01 (route)	low	none	8.0		no	
+level	T2	held_out	SRR6039996	JAOADS01 (route)	low	none	13.0		no	
+level	T2	held_out	SRR6039996	JAUYLU01 (route)	low	none	8.0		no	
+level	T2	held_out	SRR6039996	JBBINE01 (route)	present	none	143.0		no	
+level	T2	held_out	SRR6039996	Lentzea (route)	low	absent	8.0	30.1	no	
+level	T2	held_out	SRR6039996	Leucobacter (route)	absent	low	5.0	158.1	no	
+level	T2	held_out	SRR6039996	M55B111 (route)	low	none	7.0		no	
+level	T2	held_out	SRR6039996	Microbacterium (route)	low	absent	10.0	14.7	no	
+level	T2	held_out	SRR6039996	Microcystis (route)	none	low		139.1	no	
+level	T2	held_out	SRR6039996	Nemesobacter (route)	low	absent	18.0	0.0	no	
+level	T2	held_out	SRR6039996	Nocardioides (route)	low	low	23.0	61.2	yes	
+level	T2	held_out	SRR6039996	Paracoccus (route)	present	low	64.0	154.2	no	
+level	T2	held_out	SRR6039996	Pelomonas (route)	low	low	13.0	90.8	yes	
+level	T2	held_out	SRR6039996	Phytoplasma (route)	present	absent	166.0	0.0	no	
+level	T2	held_out	SRR6039996	Pir4 lineage (route)	absent	low	2.0	74.3	no	
+level	T2	held_out	SRR6039996	Priestia (route)	present	absent	209.0	0.5	no	
+level	T2	held_out	SRR6039996	RUG11872 (route)	low	none	16.0		no	
+level	T2	held_out	SRR6039996	Treponema (route)	absent	low	0.0	118.3	no	
+level	T2	held_out	SRR6039996	WLND01 (route)	low	none	51.0		no	
+level	T2	held_out	SRR6039996	novel (SSU)	present	absent	140.0	0.0	no	
+level	T2	held_out	SRR6039996	novel (SingleM)	present	present	1321.0	905.8	yes	
+level	T2	held_out	SRR6039997	AG-414-E02 (route)	low	none	7.0		no	
+level	T2	held_out	SRR6039997	Acinetobacter (route)	low	absent	15.0	4.3	no	
+level	T2	held_out	SRR6039997	Aliineobacillus (route)	low	absent	25.0	0.0	no	
+level	T2	held_out	SRR6039997	Allobosea (route)	low	absent	7.0	9.6	no	
+level	T2	held_out	SRR6039997	Aquipseudomonas (route)	present	low	79.0	155.3	no	
+level	T2	held_out	SRR6039997	BNWE01 (route)	low	none	21.0		no	
+level	T2	held_out	SRR6039997	Bodonicaedibacter (route)	low	absent	30.0	0.0	no	
+level	T2	held_out	SRR6039997	CAG-269 (route)	low	none	17.0		no	
+level	T2	held_out	SRR6039997	CAVPHZ01 (route)	present	none	435.0		no	
+level	T2	held_out	SRR6039997	CAYICL01 (route)	low	absent	26.0	0.0	no	
+level	T2	held_out	SRR6039997	CGIF01 (route)	present	absent	7341.0	0.0	no	
+level	T2	held_out	SRR6039997	DUQW01 (route)	low	none	9.0		no	
+level	T2	held_out	SRR6039997	Hominicoprocola (route)	low	none	11.0		no	
+level	T2	held_out	SRR6039997	JAAEQD01 (route)	present	none	273.0		no	
+level	T2	held_out	SRR6039997	JAGGUH01 (route)	low	none	9.0		no	
+level	T2	held_out	SRR6039997	JAYUTB01 (route)	low	none	11.0		no	
+level	T2	held_out	SRR6039997	MWH-TA3 (route)	low	none	6.0		no	
+level	T2	held_out	SRR6039997	Microbacterium (route)	low	absent	8.0	12.2	no	
+level	T2	held_out	SRR6039997	Nemesobacter (route)	low	absent	17.0	0.0	no	
+level	T2	held_out	SRR6039997	Paracoccus (route)	present	absent	66.0	5.7	no	
+level	T2	held_out	SRR6039997	Pelagibacter (route)	low	none	8.0		no	
+level	T2	held_out	SRR6039997	Phytoplasma (route)	present	absent	364.0	0.0	no	
+level	T2	held_out	SRR6039997	Pir4 lineage (route)	low	low	8.0	21.8	yes	
+level	T2	held_out	SRR6039997	Priestia (route)	present	absent	544.0	0.4	no	
+level	T2	held_out	SRR6039997	Pseudomonas (route)	low	absent	8.0	1.5	no	
+level	T2	held_out	SRR6039997	S016-54 (route)	low	none	8.0		no	
+level	T2	held_out	SRR6039997	Telluria (route)	low	absent	12.0	1.0	no	
+level	T2	held_out	SRR6039997	Treponema (route)	low	absent	10.0	0.0	no	
+level	T2	held_out	SRR6039997	UM-FILTER-42-10 (route)	low	none	6.0		no	
+level	T2	held_out	SRR6039997	novel (SSU)	present	absent	1487.0	0.0	no	
+level	T2	held_out	SRR6039997	novel (SingleM)	present	low	2502.0	43.1	no	
+level	T2	held_out	SRR6039998	AG-414-E02 (route)	low	none	7.0		no	
+level	T2	held_out	SRR6039998	Acidithrix (route)	low	none	20.0		no	
+level	T2	held_out	SRR6039998	Acinetobacter (route)	low	absent	31.0	2.9	no	
+level	T2	held_out	SRR6039998	Aliineobacillus (route)	low	absent	17.0	0.0	no	
+level	T2	held_out	SRR6039998	Aquipseudomonas (route)	present	present	101.0	158.2	yes	
+level	T2	held_out	SRR6039998	BNWE01 (route)	low	none	23.0		no	
+level	T2	held_out	SRR6039998	Bodonicaedibacter (route)	low	absent	29.0	0.0	no	
+level	T2	held_out	SRR6039998	CAG-269 (route)	low	none	13.0		no	
+level	T2	held_out	SRR6039998	CAG-273 (route)	low	none	7.0		no	
+level	T2	held_out	SRR6039998	CALRGL01 (route)	low	none	9.0		no	
+level	T2	held_out	SRR6039998	CAVPHZ01 (route)	present	none	472.0		no	
+level	T2	held_out	SRR6039998	CAYICL01 (route)	low	absent	16.0	0.0	no	
+level	T2	held_out	SRR6039998	CGIF01 (route)	present	absent	8735.0	0.0	no	
+level	T2	held_out	SRR6039998	DUQW01 (route)	low	none	13.0		no	
+level	T2	held_out	SRR6039998	Hodgkinia (route)	low	absent	6.0	0.3	no	
+level	T2	held_out	SRR6039998	Hominicoprocola (route)	low	none	22.0		no	
+level	T2	held_out	SRR6039998	JAAEQD01 (route)	low	none	8.0		no	
+level	T2	held_out	SRR6039998	JBBINE01 (route)	low	none	8.0		no	
+level	T2	held_out	SRR6039998	Microbacterium (route)	low	absent	12.0	4.9	no	
+level	T2	held_out	SRR6039998	Nemesobacter (route)	low	absent	12.0	0.0	no	
+level	T2	held_out	SRR6039998	Oceaniglobus (route)	low	absent	12.0	7.3	no	
+level	T2	held_out	SRR6039998	Paracoccus (route)	present	absent	76.0	6.6	no	
+level	T2	held_out	SRR6039998	Pelagibacter (route)	low	none	16.0		no	
+level	T2	held_out	SRR6039998	Phytoplasma (route)	present	absent	401.0	0.0	no	
+level	T2	held_out	SRR6039998	Pir4 lineage (route)	low	low	8.0	23.6	yes	
+level	T2	held_out	SRR6039998	Priestia (route)	present	absent	708.0	1.5	no	
+level	T2	held_out	SRR6039998	Pseudomonas (route)	low	absent	15.0	2.7	no	
+level	T2	held_out	SRR6039998	RUG11872 (route)	low	none	11.0		no	
+level	T2	held_out	SRR6039998	S016-54 (route)	low	none	15.0		no	
+level	T2	held_out	SRR6039998	Sphingomonas (route)	low	absent	9.0	4.3	no	
+level	T2	held_out	SRR6039998	Telluria (route)	low	absent	22.0	8.3	no	
+level	T2	held_out	SRR6039998	Treponema (route)	low	absent	7.0	0.0	no	
+level	T2	held_out	SRR6039998	UM-FILTER-42-10 (route)	low	none	15.0		no	
+level	T2	held_out	SRR6039998	novel (SSU)	present	absent	1910.0	0.0	no	
+level	T2	held_out	SRR6039998	novel (SingleM)	present	low	3185.0	32.6	no	
+call	T2	held_out	D. epigaea S1	02-FULL-45-10c (route)	absent	unresolved			no	
+call	T2	held_out	D. epigaea S1	AG-414-E02 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	Acidithrix (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	Acinetobacter (route)	unresolved	absent			no	
+call	T2	held_out	D. epigaea S1	Actinomarina (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	Aliineobacillus (route)	unresolved	absent			no	
+call	T2	held_out	D. epigaea S1	Alistipes (route)	unresolved	absent			no	
+call	T2	held_out	D. epigaea S1	Allobosea (route)	unresolved	unresolved			yes	
+call	T2	held_out	D. epigaea S1	Aquipseudomonas (route)	unresolved	unresolved			yes	
+call	T2	held_out	D. epigaea S1	BJHL01 (route)	unresolved	unresolved			yes	
+call	T2	held_out	D. epigaea S1	BNWE01 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	Bacillus (route)	unresolved	absent			no	
+call	T2	held_out	D. epigaea S1	Bodonicaedibacter (route)	unresolved	unresolved			yes	
+call	T2	held_out	D. epigaea S1	Bradyrhizobium (route)	contaminant	absent			no	
+call	T2	held_out	D. epigaea S1	Brevundimonas (route)	unresolved	absent			no	
+call	T2	held_out	D. epigaea S1	CAG-269 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	CAG-273 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	CAILQE01 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	CAJAUT01 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	CAJMSU01 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	CALDUY01 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	CALRGL01 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	CAMSXY01 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	CAMUJQ01 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	CAVPHZ01 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	CAYFQP01 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	CAYICL01 (route)	unresolved	absent			no	
+call	T2	held_out	D. epigaea S1	CAYQVA01 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	CAYUIG01 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	CAYXMN01 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	CAYZIP01 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	CAZBAY01 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	CAZJYT01 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	CAZWUV01 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	CGIF01 (route)	unresolved	unresolved			yes	
+call	T2	held_out	D. epigaea S1	CSSED10-83 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	Caccovivens (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	DAOOPL01 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	DASYPQ01 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	DT-50 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	DUQW01 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	Devosia (route)	unresolved	absent			no	
+call	T2	held_out	D. epigaea S1	Faecalibacterium (route)	unresolved	absent			no	
+call	T2	held_out	D. epigaea S1	Ferruginibacter (route)	unresolved	absent			no	
+call	T2	held_out	D. epigaea S1	Flavihumibacter (route)	unresolved	absent			no	
+call	T2	held_out	D. epigaea S1	G963455285 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	GWA2-46-9 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	HRBIN36 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	Hepatoplasma (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	Hodgkinia (route)	unresolved	absent			no	
+call	T2	held_out	D. epigaea S1	Hominicoprocola (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	Hydrogenophaga (route)	unresolved	absent			no	
+call	T2	held_out	D. epigaea S1	JAAEQD01 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	JAAYGG01 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	JAAYUH01 (route)	unresolved	unresolved			yes	
+call	T2	held_out	D. epigaea S1	JACPCR01 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	JADLCM01 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	JAFGCJ01 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	JAGGUH01 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	JAHJRV01 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	JAHJSO01 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	JAJQAP01 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	JAKPCP01 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	JALWZV01 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	JAMWDI01 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	JAOADS01 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	JAQVSJ01 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	JAUYLU01 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	JAYUTB01 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	JBBINE01 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	Lautropia (route)	unresolved	absent			no	
+call	T2	held_out	D. epigaea S1	Lentzea (route)	unresolved	unresolved			yes	
+call	T2	held_out	D. epigaea S1	Leucobacter (route)	unresolved	unresolved			yes	
+call	T2	held_out	D. epigaea S1	M55B111 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	MWDF01 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	MWH-TA3 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	MarineAlpha5-Bin12 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	Mesorhizobium (route)	unresolved	absent			no	
+call	T2	held_out	D. epigaea S1	Microbacterium (route)	unresolved	unresolved			yes	
+call	T2	held_out	D. epigaea S1	Microcoleus (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	Microcoleus-Tychonema (route)	none	unresolved			no	
+call	T2	held_out	D. epigaea S1	Microcystis (route)	none	unresolved			no	
+call	T2	held_out	D. epigaea S1	Nemesobacter (route)	unresolved	absent			no	
+call	T2	held_out	D. epigaea S1	Nocardioides (route)	unresolved	unresolved			yes	
+call	T2	held_out	D. epigaea S1	Nostoc (route)	unresolved	unresolved			yes	
+call	T2	held_out	D. epigaea S1	Oceaniglobus (route)	unresolved	absent			no	
+call	T2	held_out	D. epigaea S1	Onthovivens (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	PFEM01 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	Paenibacillus (route)	unresolved	unresolved			yes	
+call	T2	held_out	D. epigaea S1	Paracoccus (route)	unresolved	unresolved			yes	
+call	T2	held_out	D. epigaea S1	Pelagibacter (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	Pelomonas (route)	unresolved	unresolved			yes	
+call	T2	held_out	D. epigaea S1	Pelosinus (route)	unresolved	unresolved			yes	
+call	T2	held_out	D. epigaea S1	Phytoplasma (route)	unresolved	absent			no	
+call	T2	held_out	D. epigaea S1	Pir4 lineage (route)	unresolved	unresolved			yes	
+call	T2	held_out	D. epigaea S1	Priestia (route)	unresolved	absent			no	
+call	T2	held_out	D. epigaea S1	Pseudomonas (route)	contaminant	absent			no	
+call	T2	held_out	D. epigaea S1	Pseudoxanthomonas (route)	unresolved	unresolved			yes	
+call	T2	held_out	D. epigaea S1	RUG11198 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	RUG11872 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	Roseateles (route)	unresolved	unresolved			yes	
+call	T2	held_out	D. epigaea S1	S016-54 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	SZUA-430 (route)	unresolved	absent			no	
+call	T2	held_out	D. epigaea S1	Sandaracinobacteroides (route)	unresolved	unresolved			yes	
+call	T2	held_out	D. epigaea S1	Sphingomonas (route)	contaminant	contaminant			yes	
+call	T2	held_out	D. epigaea S1	Sphingopyxis (route)	unresolved	unresolved			yes	
+call	T2	held_out	D. epigaea S1	Sphingorhabdus (route)	unresolved	unresolved			yes	
+call	T2	held_out	D. epigaea S1	Spiroplasma (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	Streptomyces (route)	unresolved	unresolved			yes	
+call	T2	held_out	D. epigaea S1	Telluria (route)	unresolved	absent			no	
+call	T2	held_out	D. epigaea S1	Thermotoga (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	Treponema (route)	unresolved	unresolved			yes	
+call	T2	held_out	D. epigaea S1	UBA2336 (route)	unresolved	absent			no	
+call	T2	held_out	D. epigaea S1	UBA7672 (route)	unresolved	absent			no	
+call	T2	held_out	D. epigaea S1	UBA929 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	UM-FILTER-42-10 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	UM-FILTER-50-9 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	Ureaplasma (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	Vitreimonas (route)	unresolved	unresolved			yes	
+call	T2	held_out	D. epigaea S1	WFZT01 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	WLND01 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	XYB2-FULL-45-11 (route)	unresolved	none			no	
+call	T2	held_out	D. epigaea S1	novel (SSU)	unresolved	absent			no	
+call	T2	held_out	D. epigaea S1	novel (SingleM)	unresolved	unresolved			yes	
+call	T2	held_out	R. irregularis A2	0-14-0-20-44-26 (route)	unresolved	unresolved			yes	
+call	T2	held_out	R. irregularis A2	2-12-FULL-37-7b (route)	absent	unresolved			no	
+call	T2	held_out	R. irregularis A2	BPHB01 (route)	absent	unresolved			no	
+call	T2	held_out	R. irregularis A2	CAYLNH01 (route)	unresolved	absent			no	
+call	T2	held_out	R. irregularis A2	CAYNKT01 (route)	unresolved	none			no	
+call	T2	held_out	R. irregularis A2	CAYSOG01 (route)	absent	unresolved			no	
+call	T2	held_out	R. irregularis A2	CAZMQW01 (route)	absent	unresolved			no	
+call	T2	held_out	R. irregularis A2	CGIF01 (route)	unresolved	unresolved			yes	
+call	T2	held_out	R. irregularis A2	Fuerstiella (route)	unresolved	absent			no	
+call	T2	held_out	R. irregularis A2	G963677705 (route)	absent	unresolved			no	
+call	T2	held_out	R. irregularis A2	GCA-2728135 (route)	unresolved	unresolved			yes	
+call	T2	held_out	R. irregularis A2	JALHVH01 (route)	unresolved	absent			no	
+call	T2	held_out	R. irregularis A2	JAPPQH01 (route)	unresolved	none			no	
+call	T2	held_out	R. irregularis A2	JBBILO01 (route)	absent	unresolved			no	
+call	T2	held_out	R. irregularis A2	Ozemobacter (route)	absent	unresolved			no	
+call	T2	held_out	R. irregularis A2	Phytoplasma (route)	unresolved	unresolved			yes	
+call	T2	held_out	R. irregularis A2	RUG11867 (route)	unresolved	unresolved			yes	
+call	T2	held_out	R. irregularis A2	Telluria (route)	unresolved	absent			no	
+call	T2	held_out	R. irregularis A2	UMGS1611 (route)	unresolved	none			no	
+call	T2	held_out	R. irregularis A2	novel (SSU)	unresolved	unresolved			yes	
+call	T2	held_out	R. irregularis A2	novel (SingleM)	unresolved	unresolved			yes	
+call	T2	held_out	Rhizophagus sp. LPA8	Alloprevotella (route)	unresolved	unresolved			yes	
+call	T2	held_out	Rhizophagus sp. LPA8	CAJQGY01 (route)	absent	unresolved			no	
+call	T2	held_out	Rhizophagus sp. LPA8	CAWUKT01 (route)	none	unresolved			no	
+call	T2	held_out	Rhizophagus sp. LPA8	CAYSOG01 (route)	unresolved	absent			no	
+call	T2	held_out	Rhizophagus sp. LPA8	CAYXNZ01 (route)	absent	unresolved			no	
+call	T2	held_out	Rhizophagus sp. LPA8	CAZDFJ01 (route)	none	unresolved			no	
+call	T2	held_out	Rhizophagus sp. LPA8	CGIF01 (route)	unresolved	unresolved			yes	
+call	T2	held_out	Rhizophagus sp. LPA8	Calescibacterium (route)	unresolved	unresolved			yes	
+call	T2	held_out	Rhizophagus sp. LPA8	Chloroherpeton (route)	unresolved	unresolved			yes	
+call	T2	held_out	Rhizophagus sp. LPA8	DATEUG01 (route)	absent	unresolved			no	
+call	T2	held_out	Rhizophagus sp. LPA8	DYFA01 (route)	unresolved	none			no	
+call	T2	held_out	Rhizophagus sp. LPA8	DYLA01 (route)	absent	unresolved			no	
+call	T2	held_out	Rhizophagus sp. LPA8	G963455285 (route)	unresolved	none			no	
+call	T2	held_out	Rhizophagus sp. LPA8	GCA-2728135 (route)	absent	unresolved			no	
+call	T2	held_out	Rhizophagus sp. LPA8	JAAYQA01 (route)	unresolved	none			no	
+call	T2	held_out	Rhizophagus sp. LPA8	JABAAI01 (route)	unresolved	none			no	
+call	T2	held_out	Rhizophagus sp. LPA8	JABXJZ01 (route)	none	unresolved			no	
+call	T2	held_out	Rhizophagus sp. LPA8	JAGGZP01 (route)	unresolved	unresolved			yes	
+call	T2	held_out	Rhizophagus sp. LPA8	JAHDFB01 (route)	none	unresolved			no	
+call	T2	held_out	Rhizophagus sp. LPA8	JAHISY01 (route)	absent	unresolved			no	
+call	T2	held_out	Rhizophagus sp. LPA8	JAHRAO01 (route)	absent	unresolved			no	
+call	T2	held_out	Rhizophagus sp. LPA8	JAJYKS01 (route)	absent	unresolved			no	
+call	T2	held_out	Rhizophagus sp. LPA8	JALHVH01 (route)	absent	unresolved			no	
+call	T2	held_out	Rhizophagus sp. LPA8	JAQVET01 (route)	absent	unresolved			no	
+call	T2	held_out	Rhizophagus sp. LPA8	JBBILO01 (route)	absent	unresolved			no	
+call	T2	held_out	Rhizophagus sp. LPA8	JBBTUQ01 (route)	unresolved	unresolved			yes	
+call	T2	held_out	Rhizophagus sp. LPA8	JBFFZF01 (route)	absent	unresolved			no	
+call	T2	held_out	Rhizophagus sp. LPA8	Litorimonas (route)	unresolved	none			no	
+call	T2	held_out	Rhizophagus sp. LPA8	Niallia (route)	unresolved	unresolved			yes	
+call	T2	held_out	Rhizophagus sp. LPA8	RUG11867 (route)	unresolved	unresolved			yes	
+call	T2	held_out	Rhizophagus sp. LPA8	Raineya (route)	unresolved	none			no	
+call	T2	held_out	Rhizophagus sp. LPA8	SIG200 (route)	none	unresolved			no	
+call	T2	held_out	Rhizophagus sp. LPA8	TMED8 (route)	unresolved	unresolved			yes	
+call	T2	held_out	Rhizophagus sp. LPA8	UBA729 (route)	none	unresolved			no	
+call	T2	held_out	Rhizophagus sp. LPA8	UMGS2070 (route)	none	unresolved			no	
+call	T2	held_out	Rhizophagus sp. LPA8	WRMH01 (route)	absent	unresolved			no	
+call	T2	held_out	Rhizophagus sp. LPA8	novel (SSU)	unresolved	absent			no	
+call	T2	held_out	Rhizophagus sp. LPA8	novel (SingleM)	unresolved	unresolved			yes	
